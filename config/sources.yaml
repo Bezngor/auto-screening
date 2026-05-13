@@ -1,0 +1,21 @@
+rusprofile:
+  enabled: true
+  base_url: "https://www.rusprofile.ru"
+  search_url: "https://www.rusprofile.ru/search"
+  timeout: 15
+  retries: 3
+  delay_between_requests: 1.0  # секунды
+
+hhru:
+  enabled: true
+  base_url: "https://api.hh.ru"
+  auth_url: "https://hh.ru/oauth/authorize"
+  token_url: "https://hh.ru/oauth/token"
+  timeout: 15
+  retries: 3
+  delay_between_requests: 0.5
+  rate_limit_per_sec: 2
+
+scoring:
+  threshold: 50
+  max_score: 100
