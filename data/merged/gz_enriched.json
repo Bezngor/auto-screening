@@ -1,0 +1,1026 @@
+[
+  {
+    "name": "ООО \"Русхимхолдинг\"",
+    "inn": "5007059588",
+    "score": 72,
+    "government_contracts": {
+      "total_contracts": 23,
+      "total_amount_summary": "руб.",
+      "won_contracts": 11,
+      "lost_contracts": 0,
+      "won_amount": "11  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 11,
+      "categories": [],
+      "main_customers": [
+        {
+          "name": "млн Исполнение прекращено",
+          "amount_k": "391"
+        },
+        {
+          "name": "Минздрава России",
+          "amount_k": "667"
+        },
+        {
+          "name": "ФГБУ Росниигт ФМБА России",
+          "amount_k": "182"
+        },
+        {
+          "name": "Минздрава России",
+          "amount_k": "180"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО НПО \"Ниипав\"",
+    "inn": "6143078006",
+    "score": 79,
+    "government_contracts": {
+      "total_contracts": 3,
+      "total_amount_summary": "руб.",
+      "won_contracts": 16,
+      "lost_contracts": 0,
+      "won_amount": "16  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "АО \"Протон\"",
+    "inn": "1647002617",
+    "score": 0,
+    "government_contracts": {
+      "total_contracts": 33,
+      "total_amount_summary": "руб.",
+      "won_contracts": 2,
+      "lost_contracts": 0,
+      "won_amount": "2   руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ЗАО \"Экохиммаш\"",
+    "inn": "4402000209",
+    "score": 72,
+    "government_contracts": {
+      "total_contracts": 3,
+      "total_amount_summary": "руб.",
+      "won_contracts": 838,
+      "lost_contracts": 0,
+      "won_amount": "838  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [
+        {
+          "name": "Все Энергетика",
+          "amount_k": "428"
+        },
+        {
+          "name": "Строительство и инженерные услуги",
+          "amount_k": "375"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "410"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Статус закупки Все Выиграно",
+          "amount_k": "838"
+        },
+        {
+          "name": "Не выиграно",
+          "amount_k": "375"
+        },
+        {
+          "name": "Статус контракта Все Исполнение",
+          "amount_k": "785"
+        },
+        {
+          "name": "Исполнение прекращено",
+          "amount_k": "428"
+        },
+        {
+          "name": "млн Другие организации Категория закупки Все Энергетика",
+          "amount_k": "428"
+        },
+        {
+          "name": "Строительство и инженерные услуги",
+          "amount_k": "375"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "410"
+        },
+        {
+          "name": "ФГБУ Вниипо МЧС России",
+          "amount_k": "375"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Орбита СП\"",
+    "inn": "4312127120",
+    "score": 100,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 725,
+      "lost_contracts": 0,
+      "won_amount": "725  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Категория неизвестна",
+          "amount_k": "725"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "725"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "725"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "725"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Категория неизвестна",
+          "amount_k": "725"
+        },
+        {
+          "name": "УФСИН России по Липецкой области",
+          "amount_k": "725"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"ЕАТК\"",
+    "inn": "1215180588",
+    "score": 17,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Бионикс\"",
+    "inn": "3443114806",
+    "score": 0,
+    "government_contracts": {
+      "total_contracts": 2,
+      "total_amount_summary": "руб.",
+      "won_contracts": 890,
+      "lost_contracts": 0,
+      "won_amount": "890  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [
+        {
+          "name": "Все Добыча сырья",
+          "amount_k": "120"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "770"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "890"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "890"
+        },
+        {
+          "name": "Статус контракта Все Исполнение",
+          "amount_k": "890"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Добыча сырья",
+          "amount_k": "120"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "770"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"НПФ Химитек\"",
+    "inn": "7801091612",
+    "score": 0,
+    "government_contracts": {
+      "total_contracts": 54,
+      "total_amount_summary": "руб.",
+      "won_contracts": 9,
+      "lost_contracts": 0,
+      "won_amount": "9,8  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 12,
+      "categories": [
+        {
+          "name": "млн Энергетика",
+          "amount_k": "806"
+        },
+        {
+          "name": "ЖКХ",
+          "amount_k": "24"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Энергетика",
+          "amount_k": "806"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "АО \"Эфти Косметикс\"",
+    "inn": "7720284359",
+    "score": 67,
+    "government_contracts": {
+      "total_contracts": 2,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Делфин Кемикалс\"",
+    "inn": "7703283010",
+    "score": 72,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 215,
+      "lost_contracts": 0,
+      "won_amount": "215  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "215"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "215"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "215"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "215"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Химия",
+          "amount_k": "215"
+        },
+        {
+          "name": "Заказчики Все ФКУ Центр МТМО МЧС России",
+          "amount_k": "215"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Агат-Авто Юг\"",
+    "inn": "7724756041",
+    "score": 67,
+    "government_contracts": {
+      "total_contracts": 4,
+      "total_amount_summary": "руб.",
+      "won_contracts": 1,
+      "lost_contracts": 0,
+      "won_amount": "1,4  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [
+        {
+          "name": "Все Кокс и нефтепродукты",
+          "amount_k": "387"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Не выиграно",
+          "amount_k": "387"
+        },
+        {
+          "name": "млн Категория закупки Все Кокс и нефтепродукты",
+          "amount_k": "387"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Фабрика Бытовой Химии\"",
+    "inn": "5249134450",
+    "score": 74,
+    "government_contracts": {
+      "total_contracts": 2,
+      "total_amount_summary": "руб.",
+      "won_contracts": 100,
+      "lost_contracts": 0,
+      "won_amount": "100  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 3,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "100"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "100"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "100"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "100"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Химия",
+          "amount_k": "100"
+        },
+        {
+          "name": "Заказчики Все Управление Росгвардии по Нижегородской области",
+          "amount_k": "100"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Лайфсиз\"",
+    "inn": "5040132980",
+    "score": 69,
+    "government_contracts": {
+      "total_contracts": 424,
+      "total_amount_summary": "руб.",
+      "won_contracts": 36,
+      "lost_contracts": 0,
+      "won_amount": "36  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 14,
+      "categories": [
+        {
+          "name": "млн Прочее",
+          "amount_k": "400"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Отменена",
+          "amount_k": "237"
+        },
+        {
+          "name": "млн Прочее",
+          "amount_k": "400"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Эколь\"",
+    "inn": "0268061342",
+    "score": 50,
+    "government_contracts": {
+      "total_contracts": 392,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Мидэкс Групп\"",
+    "inn": "3123392466",
+    "score": 50,
+    "government_contracts": {
+      "total_contracts": 1281,
+      "total_amount_summary": "руб.",
+      "won_contracts": 50,
+      "lost_contracts": 0,
+      "won_amount": "50  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 15,
+      "categories": [],
+      "main_customers": [
+        {
+          "name": "млн Не определено",
+          "amount_k": "49"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Натуральные Масла\"",
+    "inn": "5044028436",
+    "score": 50,
+    "government_contracts": {
+      "total_contracts": 2,
+      "total_amount_summary": "руб.",
+      "won_contracts": 3,
+      "lost_contracts": 0,
+      "won_amount": "3,1  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [
+        {
+          "name": "млн Продукты и напитки",
+          "amount_k": "379"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Продукты и напитки",
+          "amount_k": "379"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Стройбат\"",
+    "inn": "4253020206",
+    "score": 65,
+    "government_contracts": {
+      "total_contracts": 4,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 5,
+      "categories": [
+        {
+          "name": "млн Химия",
+          "amount_k": "585"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Химия",
+          "amount_k": "585"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Олеос\"",
+    "inn": "5036162830",
+    "score": 70,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 7,
+      "lost_contracts": 0,
+      "won_amount": "7  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"ПК Стратегия\"",
+    "inn": "7725394041",
+    "score": 62,
+    "government_contracts": {
+      "total_contracts": 3,
+      "total_amount_summary": "руб.",
+      "won_contracts": 20,
+      "lost_contracts": 0,
+      "won_amount": "20  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 3,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Кейэнджи Кемикал\"",
+    "inn": "2543136576",
+    "score": 74,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "1,2"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "1,2"
+        },
+        {
+          "name": "Статус закупки Все Не выиграно",
+          "amount_k": "1,2"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "1,2"
+        },
+        {
+          "name": "Другие организации",
+          "amount_k": "1,2"
+        },
+        {
+          "name": "Категория закупки Все Химия",
+          "amount_k": "1,2"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Страда\"",
+    "inn": "4312136043",
+    "score": 70,
+    "government_contracts": {
+      "total_contracts": 3,
+      "total_amount_summary": "руб.",
+      "won_contracts": 66,
+      "lost_contracts": 0,
+      "won_amount": "66  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 4,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "66"
+        },
+        {
+          "name": "Медицина и фармакология",
+          "amount_k": "6,6"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "73"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "66"
+        },
+        {
+          "name": "Не выиграно",
+          "amount_k": "6,6"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "73"
+        },
+        {
+          "name": "Другие организации",
+          "amount_k": "6,6"
+        },
+        {
+          "name": "Категория закупки Все Химия",
+          "amount_k": "66"
+        },
+        {
+          "name": "Медицина и фармакология",
+          "amount_k": "6,6"
+        },
+        {
+          "name": "Заказчики Все Управление Роспотребнадзора по Республике Коми",
+          "amount_k": "66"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Алтсинтез\"",
+    "inn": "2222823305",
+    "score": 60,
+    "government_contracts": {
+      "total_contracts": 2893,
+      "total_amount_summary": "руб.",
+      "won_contracts": 213,
+      "lost_contracts": 0,
+      "won_amount": "213  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 1,
+      "categories": [],
+      "main_customers": [],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"ХБО \"Вита\"",
+    "inn": "7825119169",
+    "score": 100,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 9,
+      "lost_contracts": 0,
+      "won_amount": "9,1  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "9,1"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "9,1"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "9,1"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "9,1"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Химия",
+          "amount_k": "9,1"
+        },
+        {
+          "name": "Заказчики Все Российский Государственный Институт Сценических Искусств",
+          "amount_k": "9,1"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО ПК \"Империал\"",
+    "inn": "5020078220",
+    "score": 76,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 577,
+      "lost_contracts": 0,
+      "won_amount": "577  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Медицина и фармакология",
+          "amount_k": "577"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "577"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "577"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "577"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Медицина и фармакология",
+          "amount_k": "577"
+        },
+        {
+          "name": "Заказчики Все Госжилинспекция Московской области",
+          "amount_k": "577"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "АО \"Реалкосметикс\"",
+    "inn": "5040101004",
+    "score": 57,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 500,
+      "lost_contracts": 0,
+      "won_amount": "500  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 0,
+      "categories": [
+        {
+          "name": "Все Продукты и напитки",
+          "amount_k": "500"
+        },
+        {
+          "name": "Медицина и фармакология",
+          "amount_k": "500"
+        },
+        {
+          "name": "издательство и реклама",
+          "amount_k": "500"
+        },
+        {
+          "name": "Химия",
+          "amount_k": "500"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "500"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "500"
+        },
+        {
+          "name": "Статус контракта Все Исполнение",
+          "amount_k": "500"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Продукты и напитки",
+          "amount_k": "500"
+        },
+        {
+          "name": "Медицина и фармакология",
+          "amount_k": "500"
+        },
+        {
+          "name": "издательство и реклама",
+          "amount_k": "500"
+        },
+        {
+          "name": "Химия",
+          "amount_k": "500"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Эко-Стандарт-к\"",
+    "inn": "5506041561",
+    "score": 45,
+    "government_contracts": {
+      "total_contracts": 171,
+      "total_amount_summary": "руб.",
+      "won_contracts": 10,
+      "lost_contracts": 0,
+      "won_amount": "10  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 17,
+      "categories": [
+        {
+          "name": "млн Текстиль и кожа",
+          "amount_k": "954"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Текстиль и кожа",
+          "amount_k": "954"
+        },
+        {
+          "name": "Ома МВД России",
+          "amount_k": "535"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Клеона\"",
+    "inn": "4632113415",
+    "score": 61,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 9,
+      "lost_contracts": 0,
+      "won_amount": "9,8  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "9,8"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "9,8"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "9,8"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "9,8"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Химия",
+          "amount_k": "9,8"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Профи Милл\"",
+    "inn": "6949108986",
+    "score": 57,
+    "government_contracts": {
+      "total_contracts": 81,
+      "total_amount_summary": "руб.",
+      "won_contracts": 3,
+      "lost_contracts": 0,
+      "won_amount": "3,8  млн руб.",
+      "active_contracts": 0,
+      "completed_contracts": 21,
+      "categories": [
+        {
+          "name": "млн Медицина и фармакология",
+          "amount_k": "50"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "млн Медицина и фармакология",
+          "amount_k": "50"
+        },
+        {
+          "name": "млн ГБУЗ Окпнд",
+          "amount_k": "832"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"Гармония\"",
+    "inn": "7813149391",
+    "score": 0,
+    "government_contracts": {
+      "total_contracts": 3,
+      "total_amount_summary": "руб.",
+      "won_contracts": 377,
+      "lost_contracts": 0,
+      "won_amount": "377  тыс руб.",
+      "active_contracts": 0,
+      "completed_contracts": 4,
+      "categories": [
+        {
+          "name": "Все Химия",
+          "amount_k": "277"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "100"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "377"
+        },
+        {
+          "name": "Статус закупки Все Выиграно",
+          "amount_k": "377"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "377"
+        },
+        {
+          "name": "Другие организации Категория закупки Все Химия",
+          "amount_k": "277"
+        },
+        {
+          "name": "Категория неизвестна",
+          "amount_k": "100"
+        },
+        {
+          "name": "Московского района",
+          "amount_k": "100"
+        }
+      ],
+      "contracts": []
+    }
+  },
+  {
+    "name": "ООО \"ПК Ижсинтез-Химпром\"",
+    "inn": "1841030823",
+    "score": 45,
+    "government_contracts": {
+      "total_contracts": 1,
+      "total_amount_summary": "руб.",
+      "won_contracts": 0,
+      "lost_contracts": 0,
+      "won_amount": "",
+      "active_contracts": 0,
+      "completed_contracts": 2,
+      "categories": [
+        {
+          "name": "Все Медицина и фармакология",
+          "amount_k": "19"
+        }
+      ],
+      "main_customers": [
+        {
+          "name": "Участник",
+          "amount_k": "19"
+        },
+        {
+          "name": "Статус закупки Все Не выиграно",
+          "amount_k": "19"
+        },
+        {
+          "name": "Статус контракта Все Исполнение завершено",
+          "amount_k": "19"
+        },
+        {
+          "name": "Другие организации",
+          "amount_k": "19"
+        },
+        {
+          "name": "Категория закупки Все Медицина и фармакология",
+          "amount_k": "19"
+        }
+      ],
+      "contracts": []
+    }
+  }
+]

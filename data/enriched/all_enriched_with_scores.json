@@ -1,0 +1,6468 @@
+[
+  {
+    "id": "4246989",
+    "name": "ООО \"ЭС.Си. Джонсон\"",
+    "ogrn": "1027700364526",
+    "registration_date": "26.08.1998",
+    "inn": "7705220985",
+    "capital": "1 392 372 000 руб.",
+    "address": "г Химки, ул Панфилова, влд. 21 стр. 1, помещ. 3",
+    "director": "Ахметова Валентина Анисимовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959375121",
+      "+74959375121,доб261"
+    ],
+    "emails": [
+      "info@scj.com",
+      "ybakanov@scj.com"
+    ],
+    "site": "http://www.scjohnson-cis.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "6,7 млрд руб.",
+    "profit": "282 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3098274",
+    "name": "АО \"СНПХ\"",
+    "ogrn": "1021603618695",
+    "registration_date": "24 марта 2016 г.",
+    "inn": "1660000129",
+    "capital": "19 895 860 руб.",
+    "address": "город Казань, ул. Николая Ершова, д.29",
+    "director": "Гамилов Ильдар Агеламович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78432122424",
+      "+78432726081"
+    ],
+    "emails": [
+      "locmanova.e.n@neftpx.ru",
+      "smail180785@yandex.ru"
+    ],
+    "site": "http://neftpx.ru/",
+    "okved_main": "Производство органических поверхностно-активных веществ, кроме мыла",
+    "revenue": "4,3 млрд руб.",
+    "profit": "412 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 12,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство органических поверхностно-активных веществ, кроме мыла"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_blocked_headed",
+          "details": "hh.ru blocked (Cloudflare detects headless even with xvfb)",
+          "pending_browser": true,
+          "blocked_at": "2026-05-16T07:00:12.424750"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 4,319,882,000 руб., тренд: -9%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 33.8 лет (15.07.1992)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Гамилов Ильдар Агеламович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3629455",
+    "name": "ООО \"Русхимхолдинг\"",
+    "ogrn": "1075007003202",
+    "registration_date": "02 июня 2025 г.",
+    "inn": "5007059588",
+    "capital": "22 000 000 руб.",
+    "address": "город Красногорск, ул Александра Блока (Опалиха Мкр.), д. 7, помещ. XVIII",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955777001"
+    ],
+    "emails": [
+      "tender@rhholding.ru"
+    ],
+    "site": "http://www.rh-holding.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "3,0 млрд руб.",
+    "profit": "495 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2675052",
+    "name": "ООО \"Лорен Косметик\"",
+    "ogrn": "1025001825177",
+    "registration_date": "20 марта 2023 г.",
+    "inn": "5017032987",
+    "capital": "22 000 руб.",
+    "address": "Истринский район, город Дедовск, ул. Фабричная ветка, д.15",
+    "director": "Ихонькин Евгений Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955617786",
+      "+74955617765,доб101"
+    ],
+    "emails": [
+      "kalinina.d@alkor.co.ru",
+      "loren@istra.ru"
+    ],
+    "site": "http://www.loren-kosmetic.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "2,9 млрд руб.",
+    "profit": "54 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1358670",
+    "name": "ООО \"Интерфилл\"",
+    "ogrn": "1084716001040",
+    "registration_date": "15.05.2008",
+    "inn": "4716030451",
+    "capital": "189 240 000 руб.",
+    "address": "Тосненский район, город Тосно, Московское ш., д. 1",
+    "director": "Алликас Дмитрий Игоревич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78123036760",
+      "+78123036881"
+    ],
+    "emails": [
+      "valentina.novikova@interfillru.ru",
+      "svetlana.samontiva@interfillru.ru"
+    ],
+    "site": "http://www.excella-pharma-source.de/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "2,8 млрд руб.",
+    "profit": "193 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 2,794,344,000 руб., тренд: +5%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 18.0 лет (15.05.2008)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Алликас Дмитрий Игоревич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271211"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2517488",
+    "name": "ООО \"Парфюм Стиль\"",
+    "ogrn": "1075035000930",
+    "registration_date": "03.08.2007",
+    "inn": "5035036173",
+    "capital": "4 100 000 руб.",
+    "address": "г Электрогорск, ул Буденного, д. 5 стр. О, кабинет 35",
+    "director": "Хажоян Гагик Суренович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74964331349",
+      "+79037998355"
+    ],
+    "emails": [
+      "nelya-ziganshina@mail.ru",
+      "flavob@mail.ru"
+    ],
+    "site": "http://parfumstyle.com/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "2,4 млрд руб.",
+    "profit": "88 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10544694",
+    "name": "ООО \"Биофармлаб\"",
+    "ogrn": "1165010051040",
+    "registration_date": "06.07.2016",
+    "inn": "5010052053",
+    "capital": "10 000 руб.",
+    "address": "город Дубна, пр-кт Науки, д. 25",
+    "director": "Дымчук Иван Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79161142044"
+    ],
+    "emails": [
+      "schetinina@biopharmlab.ru"
+    ],
+    "site": "http://biofarmlab.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "2,3 млрд руб.",
+    "profit": "739 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5744023",
+    "name": "ООО НПО \"Ниипав\"",
+    "ogrn": "1116174005837",
+    "registration_date": "02 декабря 2024 г.",
+    "inn": "6143078006",
+    "capital": "9 100 000 руб.",
+    "address": "город Волгодонск, ул. Химиков, д.62",
+    "director": "Клейбанов Михаил Семенович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78639243103",
+      "+78639243101"
+    ],
+    "emails": [
+      "info@niipav.ru",
+      "evgenia.kislova@niipav.ru"
+    ],
+    "site": "http://niipav.ru/",
+    "okved_main": "Производство органических поверхностно-активных веществ, кроме мыла",
+    "revenue": "2,2 млрд руб.",
+    "profit": "58 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7394466",
+    "name": "ООО \"Уник Косметик\"",
+    "ogrn": "1145029013315",
+    "registration_date": "21 октября 2020 г.",
+    "inn": "5029191685",
+    "capital": "35 000 000 руб.",
+    "address": "город Дмитров, поселок Рыбное, Уникальная ул., д. 1 стр. 1",
+    "director": "Егоров Михаил Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955765011",
+      "+74957447272"
+    ],
+    "emails": [
+      "belyaeva@uniq-cosmetic.ru",
+      "info@uniq-cosmetic.ru"
+    ],
+    "site": "http://uniq-cosmetic.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "2,1 млрд руб.",
+    "profit": "50 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "336855",
+    "name": "ООО \"Капелла\"",
+    "ogrn": "1045206808349",
+    "registration_date": "14.04.2004",
+    "inn": "5249072235",
+    "capital": "374 664 390 руб.",
+    "address": "г Дзержинск, Автозаводское ш, д. 61б к. 1",
+    "director": "Новиков Дмитрий Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78313275394",
+      "+78312729710"
+    ],
+    "emails": [
+      "vera_ilyina@cotyinc.com",
+      "wprd@kis.ru"
+    ],
+    "site": "http://www.ford.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "2,1 млрд руб.",
+    "profit": "165 млн руб.",
+    "score_data": {
+      "total_score": 80,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 25,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "4 вакансии, включая Лаборант"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 2,112,833,000 руб., тренд: +98%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 22.1 лет (14.04.2004)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Новиков Дмитрий Николаевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268343"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "10301124",
+    "name": "ООО \"Шайн Системс\"",
+    "ogrn": "1165476054875",
+    "registration_date": "24 сентября 2018 г.",
+    "inn": "5407951552",
+    "capital": "10 000 руб.",
+    "address": "г Новосибирск, Большевистская ул, д. 125/9, этаж 1 офис 38, 39",
+    "director": "Изепов Виталий Валериевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79130074610"
+    ],
+    "emails": [
+      "zakaz@shinesystems.ru"
+    ],
+    "site": "http://www.shinesystems.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "2,1 млрд руб.",
+    "profit": "147 млн руб.",
+    "score_data": {
+      "total_score": 75,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 25,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "3 вакансии: Оператор производственной линии (2), Торговый представитель",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:25:11.661468"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 2,095,282,000 руб., тренд: +0%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 10.3 лет (20.01.2016)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Изепов Виталий Валериевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269625"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "4105438",
+    "name": "ООО \"Дьютибокс\"",
+    "ogrn": "1073435002266",
+    "registration_date": "13 апреля 2026 г.",
+    "inn": "3435085189",
+    "capital": "10 000 руб.",
+    "address": "Среднеахтубинский р-н, рп. Средняя Ахтуба, Промышленная ул., д. 12а, помещ. 204",
+    "director": "Куртенкова Мария Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78443291573",
+      "+78443291262"
+    ],
+    "emails": [
+      "emal.ramzi@mail.ru",
+      "buh@grass.su"
+    ],
+    "site": "http://dutybox.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "2,0 млрд руб.",
+    "profit": "142 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 2,011,519,000 руб., тренд: +52%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 19.1 лет (29.03.2007)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 55
+    }
+  },
+  {
+    "id": "431493",
+    "name": "АО \"Протон\"",
+    "ogrn": "1021601898119",
+    "registration_date": "02 июля 2020 г.",
+    "inn": "1647002617",
+    "capital": "50 000 руб.",
+    "address": "Заинский р-н, п/р Протон, зд. 116б",
+    "director": "Гараев Ленар Фаридович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78432928440",
+      "+78432770158"
+    ],
+    "emails": [
+      "proton@mi.ru",
+      "zaoproton@yandex.ru"
+    ],
+    "site": "http://zaoproton.ru/",
+    "okved_main": "Производство органических поверхностно-активных веществ, кроме мыла",
+    "revenue": "2,0 млрд руб.",
+    "profit": "355 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 12,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство органических поверхностно-активных веществ, кроме мыла"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,971,197,000 руб., тренд: -9%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 31.8 лет (19.07.1994)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Гараев Ленар Фаридович",
+          "director_position": "заместитель генерального директора",
+          "data_source": "rusprofile_raw"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2060065",
+    "name": "ЗАО \"Экохиммаш\"",
+    "ogrn": "1024401232360",
+    "registration_date": "20 сентября 2022 г.",
+    "inn": "4402000209",
+    "capital": "200 000 руб.",
+    "address": "Буйский район, город Буй, ул. Чапаева, д. 1",
+    "director": "Хвалимов Дмитрий Васильевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74943522655",
+      "+74943521745"
+    ],
+    "emails": [
+      "olga@ecochim.ru",
+      "ecochim.ru.olga@ecochim.ru"
+    ],
+    "site": "http://ecochim.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,9 млрд руб.",
+    "profit": "161 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "446566",
+    "name": "ООО \"Арнест Косметикс\"",
+    "ogrn": "1025002875644",
+    "registration_date": "02.12.2002",
+    "inn": "5024055294",
+    "capital": "2 611 471 118,41 руб.",
+    "address": "тер Промплощадка N 1, д. 1 стр. 1",
+    "director": "Питько Олег Евгеньевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79104288991",
+      "+74952316992"
+    ],
+    "emails": [
+      "notario.fns@bk.ru",
+      "nadejda.telegina@oriflame.com"
+    ],
+    "site": "http://nurachas.wix.com/rabota",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,8 млрд руб.",
+    "profit": "-436 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7218461",
+    "name": "ООО \"Лаборатория \"Р.Т.Х\"",
+    "ogrn": "1141690006314",
+    "registration_date": "31.01.2014",
+    "inn": "1659142263",
+    "capital": "100 000 руб.",
+    "address": "город Казань, Габдуллы Тукая ул., д. 152",
+    "director": "Котова Елена Сергеевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78435704242",
+      "+78432773656"
+    ],
+    "emails": [
+      "info@hairfood.ru",
+      "info@rth-lab.ru"
+    ],
+    "site": "http://rth-lab.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,8 млрд руб.",
+    "profit": "-2,0 млн руб.",
+    "score_data": {
+      "total_score": 65,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий на hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,764,970,000 руб., тренд: +105%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.3 лет (31.01.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Котова Елена Сергеевна",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268283"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11427674",
+    "name": "ООО НПО \"Полихимаэро\"",
+    "ogrn": "1187456019475",
+    "registration_date": "28.04.2018",
+    "inn": "7449136419",
+    "capital": "10 000 руб.",
+    "address": "город Челябинск, Копейское ш, д. 50, здание цех №2",
+    "director": "Лаврик Алексей Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79630778543",
+      "+73512140161"
+    ],
+    "emails": [
+      "degtereva.elena@lavr.ru",
+      "anna.t.lavr@yandex.ru"
+    ],
+    "site": "http://lavr.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,7 млрд руб.",
+    "profit": "280 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5523133",
+    "name": "ООО \"Аэро-Про\"",
+    "ogrn": "1112348001336",
+    "registration_date": "01 ноября 2024 г.",
+    "inn": "2348032485",
+    "capital": "10 000 руб.",
+    "address": "Северский район, поселок городского типа Афипский, Шоссейная ул, влд. 33б",
+    "director": "Бреслав Александр Юрьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78002504526"
+    ],
+    "emails": [
+      "pl-info@aerosol-pro.ru"
+    ],
+    "site": "http://www.kvad-pro.ru/",
+    "okved_main": "Производство средств для ароматизации и дезодорирования воздуха и восков",
+    "revenue": "1,7 млрд руб.",
+    "profit": "134 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство средств для ароматизации и дезодорирования воздуха и восков"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,690,185,000 руб., тренд: +6%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 14.8 лет (02.08.2011)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 52
+    }
+  },
+  {
+    "id": "10200927",
+    "name": "ООО \"Форсайт Лаб\"",
+    "ogrn": "5157746000385",
+    "registration_date": "20 января 2026 г.",
+    "inn": "7734367968",
+    "capital": "22 727,27 руб.",
+    "address": "город Москва, пр-кт Мира, д. 102 стр. 25, ком. 200",
+    "director": "Дубиненков Иван Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79266796752",
+      "+74993229675"
+    ],
+    "emails": [
+      "info@fermabenua.ru",
+      "info@cleeny.ru"
+    ],
+    "site": "http://cleeny.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "1,7 млрд руб.",
+    "profit": "262 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10719591",
+    "name": "ООО \"Мульсан\"",
+    "ogrn": "1162375046030",
+    "registration_date": "03 марта 2026 г.",
+    "inn": "2312252688",
+    "capital": "10 000 руб.",
+    "address": "п Березовый, ул Им. Профессора Рудакова, д. 65",
+    "director": "Филатов Николай Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79282405957",
+      "+79182588787"
+    ],
+    "emails": [
+      "mulsan.info@yandex.ru",
+      "mivviv@yandex.ru"
+    ],
+    "site": "http://mulsan.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,7 млрд руб.",
+    "profit": "38 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,674,057,000 руб., тренд: +99%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 9.6 лет (14.10.2016)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — Московская область"
+        }
+      },
+      "total_score": 70
+    }
+  },
+  {
+    "id": "3825320",
+    "name": "ООО \"Орбита СП\"",
+    "ogrn": "1034313511000",
+    "registration_date": "10 февраля 2026 г.",
+    "inn": "4312127120",
+    "capital": "10 000 руб.",
+    "address": "город Киров, Московская ул., д. 102в, помещ. 33;34",
+    "director": "Куклин Михаил Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78336140946",
+      "+74951184454"
+    ],
+    "emails": [
+      "info@sporbita.ru",
+      "ctm@sporbita.ru"
+    ],
+    "site": "http://sporbita.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,5 млрд руб.",
+    "profit": "38 млн руб.",
+    "score_data": {
+      "total_score": 80,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "5 вакансий, включая Технолог (+5)"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,479,280,000 руб., тренд: +17%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 23.1 лет (25.04.2003)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Куклин Михаил Николаевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268315"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3055391",
+    "name": "ООО \"Русская Косметика\"",
+    "ogrn": "1095032010028",
+    "registration_date": "12 февраля 2024 г.",
+    "inn": "5032216026",
+    "capital": "10 000 руб.",
+    "address": "город Одинцово, Вокзальная ул., д. 53 литера ц, офис 2",
+    "director": "Свергун Сергей Геннадьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959819200,доб123",
+      "+74959819200,доб106"
+    ],
+    "emails": [
+      "sert@krasnaya.net",
+      "larisa1600@yandex.ru"
+    ],
+    "site": "http://www.krasnaya.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,4 млрд руб.",
+    "profit": "-39 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "99021",
+    "name": "ООО \"Вестар\"",
+    "ogrn": "1026200951039",
+    "registration_date": "09 января 2023 г.",
+    "inn": "6228034150",
+    "capital": "22 000 руб.",
+    "address": "г. Рязань, Садовая ул., д. 42б, помещ. 2",
+    "director": "Харченко Алла Юрьевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74912243307",
+      "+74912427160"
+    ],
+    "emails": [
+      "info@vestar.net",
+      "vestar62@yandex.ru"
+    ],
+    "site": "http://vestar.net/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,4 млрд руб.",
+    "profit": "12 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "289297",
+    "name": "ООО \"Аюна\"",
+    "ogrn": "1037828067310",
+    "registration_date": "20 июня 2025 г.",
+    "inn": "7813192189",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Лиговский пр-кт, д. 56 литера г, помещение № 306",
+    "director": "Баховец Наталия Васильевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78127644335",
+      "+78129153418"
+    ],
+    "emails": [
+      "mariyanbk@mail.ru",
+      "ayna@ayna-spb.ru"
+    ],
+    "site": "http://ayna-spb.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,3 млрд руб.",
+    "profit": "302 млн руб.",
+    "score_data": {
+      "total_score": 75,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 15,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "5 вакансий: SMM-менеджер (2), Дизайнер (1), Директор магазина (1), Разнорабочий (1)",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:40:54.225052"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,320,634,000 руб., тренд: +73%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 22.6 лет (06.10.2003)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Баховец Наталия Васильевна",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271171"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7317193",
+    "name": "ООО \"Вилсен Групп\"",
+    "ogrn": "1147746826545",
+    "registration_date": "28 сентября 2020 г.",
+    "inn": "7705515210",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Рижский пр-д, д. 13, пом I ком I",
+    "director": "Сеничев Владимир Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957448190",
+      "+74956427036"
+    ],
+    "emails": [
+      "info@vilsen.ru",
+      "galina.kozhina@vilsen.ru"
+    ],
+    "site": "http://vilsen.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,3 млрд руб.",
+    "profit": "17 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7329822",
+    "name": "ООО \"ЕАТК\"",
+    "ogrn": "1141215003203",
+    "registration_date": "20 мая 2022 г.",
+    "inn": "1215180588",
+    "capital": "500 000 руб.",
+    "address": "город Йошкар-Ола, ул. Машиностроителей, д. 112а, офис 2",
+    "director": "Гилязов Рафаэль Гумарович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78362401445",
+      "+78362343343"
+    ],
+    "emails": [
+      "rafa30@yandex.ru",
+      "cbo_ooo@mail.ru"
+    ],
+    "site": "http://elizardom.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "1,3 млрд руб.",
+    "profit": "72 млн руб.",
+    "score_data": {
+      "total_score": 77,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "3 вакансии"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,267,879,000 руб., тренд: +5%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.0 лет (28.04.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Гилязов Рафаэль Гумарович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268333"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2258536",
+    "name": "ООО \"Мирролла Лаб\"",
+    "ogrn": "1047855172551",
+    "registration_date": "01 апреля 2024 г.",
+    "inn": "7802312529",
+    "capital": "10 000 руб.",
+    "address": "Всеволожский район, городской поселок Кузьмоловский, Заводская ул., д. 3 к. 361а, помещ. 2-н",
+    "director": "Новыйдарский Александр Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78123812929",
+      "+78123892121"
+    ],
+    "emails": [
+      "auditor@mirrolla.ru",
+      "mlg@mirrolla.ru"
+    ],
+    "site": "http://mirrolla.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,3 млрд руб.",
+    "profit": "242 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,263,234,000 руб., тренд: +6%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 21.4 лет (21.12.2004)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Новыйдарский Александр Владимирович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271179"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11926062",
+    "name": "ООО \"Клининг Сервис\"",
+    "ogrn": "1197847217996",
+    "registration_date": "19 марта 2025 г.",
+    "inn": "7813640377",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Дивенская ул., д. 5 литер а, помещение 76-н офис 2",
+    "director": "Городилов Иван Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78129112772",
+      "+78129490783"
+    ],
+    "emails": [
+      "zakaz@septivit.ru",
+      "clin_tend@mail.ru"
+    ],
+    "site": "http://septivit.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "1,2 млрд руб.",
+    "profit": "23 млн руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 5,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "19 вакансий (уточнено: косметика СПб): Косметолог (5), Администратор (3), Врач (1), Другое (4)",
+          "pending_browser": false,
+          "blocked_at": "2026-05-15T07:20:11.060218",
+          "parsed_at": "2026-05-15T07:39:53.130720"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,205,844,000 руб., тренд: +28%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 6.5 лет (01.11.2019)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Городилов Иван Александрович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271151"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "59224",
+    "name": "ООО \"Алва\"",
+    "ogrn": "1022301214440",
+    "registration_date": "11 июля 2013 г.",
+    "inn": "2308009320",
+    "capital": "239 715 руб.",
+    "address": "г Краснодар, Минская ул, д. 122/2, кв. 62 помещ. 1-6,4/1",
+    "director": "Горшенев Алексей Зиновьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78612225379",
+      "+78612341709"
+    ],
+    "emails": [
+      "2308009320_230801001@eo.tensor.ru",
+      "info@vesta-alva.ru"
+    ],
+    "site": "http://vesta-alva.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,2 млрд руб.",
+    "profit": "190 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,195,051,000 руб., тренд: +7%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 32.6 лет (25.10.1993)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 52
+    }
+  },
+  {
+    "id": "1950631",
+    "name": "ООО \"Сикмо\"",
+    "ogrn": "1105003006217",
+    "registration_date": "06 марта 2026 г.",
+    "inn": "5003088980",
+    "capital": "12 000 руб.",
+    "address": "город Москва, б-р Большой (Инновационного Центра Сколково Тер), д. 42 стр. 1, эт 1 пом 334 раб 45",
+    "director": "Загузов Михаил Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79852202533",
+      "+74954774403"
+    ],
+    "emails": [
+      "buh1@6006911.ru",
+      "hr@sikmo.ru"
+    ],
+    "site": "http://sikmo.ru/",
+    "okved_main": "&quot;Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств&quot;",
+    "revenue": "1,1 млрд руб.",
+    "profit": "63 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4345889",
+    "name": "ООО ПХК \"Алабино\"",
+    "ogrn": "1037729032351",
+    "registration_date": "03 декабря 2024 г.",
+    "inn": "7729398696",
+    "capital": "10 000 руб.",
+    "address": "город Москва, пер. Брюсов, д.2/14 к.4",
+    "director": "Белов Евгений Вениаминович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959734941",
+      "+74959434941"
+    ],
+    "emails": [
+      "kadralabino@mail.ru",
+      "snab@alabino.com"
+    ],
+    "site": "http://www.alabino.su/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "1,1 млрд руб.",
+    "profit": "248 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "6610362",
+    "name": "ООО НПО \"Полихимтехнологии\"",
+    "ogrn": "1127449005507",
+    "registration_date": "11.12.2012",
+    "inn": "7449111365",
+    "capital": "20 000 руб.",
+    "address": "город Челябинск, Копейское ш, д. 50г стр. 1, офис 1",
+    "director": "Лаврик Алексей Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73512140161",
+      "+73519030564"
+    ],
+    "emails": [
+      "petrova.m.lavr@yandex.ru",
+      "info@lavr.ru"
+    ],
+    "site": "http://lavr.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,1 млрд руб.",
+    "profit": "187 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1207700334841",
+    "name": "ООО \"Русхимтэк\"",
+    "ogrn": "1207700334841",
+    "registration_date": "06 марта 2025 г.",
+    "inn": "9728012625",
+    "capital": "25 000 руб.",
+    "address": "город Москва, ул Бутлерова, д. 17, помещ. 95/3",
+    "director": "Крупкин Сергей Евгеньевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74950212223",
+      "+74950236802"
+    ],
+    "emails": [
+      "tender@umka.su",
+      "info@antiseptic.su"
+    ],
+    "site": "http://umka.su/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "1,1 млрд руб.",
+    "profit": "5,7 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7617634",
+    "name": "ООО \"Химпромлаб\"",
+    "ogrn": "1155263003158",
+    "registration_date": "17 марта 2026 г.",
+    "inn": "5263114582",
+    "capital": "3 000 000 руб.",
+    "address": "город Нижний Новгород, ул. Чаадаева, д. 1, помещ. 17-19",
+    "director": "Колотькова Наталья Николаевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78122480881",
+      "+74959800648"
+    ],
+    "emails": [
+      "e.pichugina@opti-com.ru",
+      "info.hpl@himpromlab.com"
+    ],
+    "site": "http://himpromlab.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,0 млрд руб.",
+    "profit": "123 млн руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 10,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: Дворник"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,023,991,000 руб., тренд: +34%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.1 лет (24.04.2015)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Колотькова Наталья Николаевна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268323"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7166265",
+    "name": "ООО \"Глорус-Норд\"",
+    "ogrn": "1147847061240",
+    "registration_date": "19.02.2014",
+    "inn": "7806520390",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, ш. Революции, д. 69",
+    "director": "Шмараев Никита Игоревич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78126151222",
+      "+78126151221"
+    ],
+    "emails": [
+      "info@glorus.ru",
+      "primer@mail.ru"
+    ],
+    "site": "http://glorus.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,0 млрд руб.",
+    "profit": "90 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_blocked_headed",
+          "details": "hh.ru blocked (Cloudflare detects headless even with xvfb)",
+          "pending_browser": true,
+          "blocked_at": "2026-05-16T07:00:19.799479"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,018,187,000 руб., тренд: +40%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.2 лет (19.02.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Шмараев Никита Игоревич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271183"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "4024619",
+    "name": "ООО \"Домбытхим\"",
+    "ogrn": "1090107001082",
+    "registration_date": "04 августа 2017 г.",
+    "inn": "0107017663",
+    "capital": "10 000 руб.",
+    "address": "Тахтамукайский район, поселок городского типа Яблоновский, ул. Ленина, д. 39а",
+    "director": "Натхо Саниет Шихамовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78612001492",
+      "+78612001495"
+    ],
+    "emails": [
+      "technolog@dbxim.ru",
+      "bux@dbxim.ru"
+    ],
+    "site": "http://dbxim.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "1,0 млрд руб.",
+    "profit": "29 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 1,006,255,000 руб., тренд: +11%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 16.7 лет (25.08.2009)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 55
+    }
+  },
+  {
+    "id": "10267916",
+    "name": "ООО \"Новэлхим\"",
+    "ogrn": "5157746188177",
+    "registration_date": "17 марта 2026 г.",
+    "inn": "7716812648",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Яузская ул., д. 8 стр. 2, ком. 11, 12, 13, этаж 1",
+    "director": "Панасик Иван Дмитриевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956401757",
+      "+79262354151"
+    ],
+    "emails": [
+      "info@novelhim.ru",
+      "panasikivan@gmail.com"
+    ],
+    "site": "http://новэлхим.рф/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "985 млн руб.",
+    "profit": "56 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "539097",
+    "name": "ООО \"Дина+\"",
+    "ogrn": "1035009151671",
+    "registration_date": "06.01.1999",
+    "inn": "5045022740",
+    "capital": "10 000 руб.",
+    "address": "г Ступино, ул Некрасова, д. 12/9, помещ. 1",
+    "director": "Балакирев Илья Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74952492911",
+      "+74955438360"
+    ],
+    "emails": [
+      "i.balakirev@dina-plus.ru"
+    ],
+    "site": "http://dina-plus.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "956 млн руб.",
+    "profit": "22 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5434667",
+    "name": "ООО \"Контракт ЛТД\"",
+    "ogrn": "1105005001364",
+    "registration_date": "01.10.2010",
+    "inn": "5005052562",
+    "capital": "10 000 руб.",
+    "address": "г Воскресенск, Московская ул, д. 32б",
+    "director": "Штетингер Виктор Андреевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79164227691",
+      "+74964437904"
+    ],
+    "emails": [
+      "contract01@mail.ru"
+    ],
+    "site": "http://contract-ltd.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "926 млн руб.",
+    "profit": "348 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7875778",
+    "name": "ООО \"Эколаборатория\"",
+    "ogrn": "1157746806470",
+    "registration_date": "03 апреля 2017 г.",
+    "inn": "7722338698",
+    "capital": "500 000 руб.",
+    "address": "город Москва, ул. 2-Я Машиностроения, д. 17 стр. 1, э 2 пом I к 63 оф 3",
+    "director": "Дадашева Татьяна Алексеевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74993941307"
+    ],
+    "emails": [
+      "info@ec-l.ru",
+      "ttdem@yandex.ru"
+    ],
+    "site": "http://ec-l.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "906 млн руб.",
+    "profit": "123 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "9185724",
+    "name": "ООО \"Химпромпроект\"",
+    "ogrn": "1144725001024",
+    "registration_date": "13 марта 2018 г.",
+    "inn": "4725485039",
+    "capital": "20 001 руб.",
+    "address": "Ломоносовский район, кв-л 2 (Южная Часть Промзоны Горелово Тер), квартал 2 дом 52",
+    "director": "Привалов Сергей Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78122519505",
+      "+78123096060"
+    ],
+    "emails": [
+      "tshumilova@bbf.spb.ru",
+      "info@bbf.spb.ru"
+    ],
+    "site": "http://bbf.spb.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "866 млн руб.",
+    "profit": "147 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 865,761,000 руб., тренд: -16%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.4 лет (03.12.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Привалов Сергей Николаевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271215"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11935008",
+    "name": "ООО \"Про-Брайт\"",
+    "ogrn": "1194704026516",
+    "registration_date": "14 октября 2022 г.",
+    "inn": "4716046596",
+    "capital": "10 000 руб.",
+    "address": "Тосненский район, городской поселок Фёдоровское, Средняя ул., д. 8 к. 1, офис 1",
+    "director": "Сапельников Александр Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78122444420"
+    ],
+    "emails": [
+      "post@pro-brite.com"
+    ],
+    "site": "http://pro-brite.com/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "843 млн руб.",
+    "profit": "55 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 843,346,000 руб., тренд: +12%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 6.5 лет (14.11.2019)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Сапельников Александр Сергеевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271187"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2516060",
+    "name": "ООО \"Дизайнсоап\"",
+    "ogrn": "5087746075698",
+    "registration_date": "02 апреля 2026 г.",
+    "inn": "7713661743",
+    "capital": "500 000 руб.",
+    "address": "город Москва, пр-кт Андропова, д.17 к.1, 127",
+    "director": "Дадашева Татьяна Алексеевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78005055781"
+    ],
+    "emails": [
+      "info@cafemimi.ru",
+      "7713661743_772501001@eo.tensor.ru"
+    ],
+    "site": "http://www.cafemimi.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "795 млн руб.",
+    "profit": "107 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "6006635",
+    "name": "ООО \"Бионикс\"",
+    "ogrn": "1123443001395",
+    "registration_date": "04 декабря 2025 г.",
+    "inn": "3443114806",
+    "capital": "10 000 руб.",
+    "address": "город Волгоград, Историческая ул., д. 187б",
+    "director": "Величко Игорь Анатольевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78007075430"
+    ],
+    "emails": [
+      "box@v-bio.ru"
+    ],
+    "site": "http://www.v-bio.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "795 млн руб.",
+    "profit": "-30 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 794,692,000 руб., тренд: -13%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 14.1 лет (20.03.2012)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 50
+    }
+  },
+  {
+    "id": "7634655",
+    "name": "ООО \"Технологии Красоты\"",
+    "ogrn": "1154025001250",
+    "registration_date": "17.04.2015",
+    "inn": "4003036242",
+    "capital": "10 000 руб.",
+    "address": "Боровский район, деревня Коряково, Армейская ул., д. 39",
+    "director": "Гурова Анастасия Андреевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79154601960",
+      "+74843868059"
+    ],
+    "emails": [
+      "glavbuh1@iq-cosmatic.ru",
+      "glavbuh1@iq-cosmetic.ru"
+    ],
+    "site": "http://iq-cosmetic.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "792 млн руб.",
+    "profit": "77 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2110933",
+    "name": "ООО \"Дентал-Косметик-Рус\"",
+    "ogrn": "1075047006473",
+    "registration_date": "10.05.2007",
+    "inn": "5008043799",
+    "capital": "30 000 руб.",
+    "address": "город Долгопрудный, пр-кт Пацаева, д.7 корпус 6",
+    "director": "Пиллих Даниил Дмитриевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959948369",
+      "+74955146877"
+    ],
+    "emails": [
+      "dmitrieva@dental-kosmetik.ru",
+      "bulatov@dental-kosmetik.ru"
+    ],
+    "site": "http://dental-kosmetik.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "786 млн руб.",
+    "profit": "11 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "607541",
+    "name": "ООО \"Народные Промыслы\"",
+    "ogrn": "1047796209757",
+    "registration_date": "11 ноября 2025 г.",
+    "inn": "7715515346",
+    "capital": "100 000 руб.",
+    "address": "город Москва, Гостиничная ул., д. 3, этаж 5 офис. блок 520-521",
+    "director": "Родькина Екатерина Сергеевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79166115853",
+      "+74957887276"
+    ],
+    "emails": [
+      "bogorodski@eld.ru",
+      "derunec@eld.ru"
+    ],
+    "site": "http://narodkosmetika.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "786 млн руб.",
+    "profit": "259 тыс. руб.",
+    "score_data": {}
+  },
+  {
+    "id": "449506",
+    "name": "ООО \"НПФ Химитек\"",
+    "ogrn": "1037800047075",
+    "registration_date": "01 декабря 2023 г.",
+    "inn": "7801091612",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Ново-Никитинская ул, д. 14 литера б",
+    "director": "Ушакова Вера Николаевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78124480034",
+      "+78124480033"
+    ],
+    "emails": [
+      "info@chemitech.ru",
+      "info@chrmitech.ru"
+    ],
+    "site": "http://www.chemitech.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "762 млн руб.",
+    "profit": "107 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 761,667,000 руб., тренд: +13%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 29.0 лет (05.05.1997)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Ушакова Вера Николаевна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271197"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11039059",
+    "name": "ООО \"Арома Хоум\"",
+    "ogrn": "1175007007614",
+    "registration_date": "15 декабря 2020 г.",
+    "inn": "5044108850",
+    "capital": "100 000 руб.",
+    "address": "г Дубна, ул Академика Алексея Сисакяна, д. 7, ком. 1",
+    "director": "Дорофеев Денис Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956424741"
+    ],
+    "emails": [
+      "fin@aromaharmony.ru",
+      "info@aromaharmony.ru"
+    ],
+    "site": "http://aromaharmony.ru/",
+    "okved_main": "Производство средств для ароматизации и дезодорирования воздуха и восков",
+    "revenue": "744 млн руб.",
+    "profit": "15 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3526827",
+    "name": "АО \"Мэзопласт\"",
+    "ogrn": "1027700060838",
+    "registration_date": "13 июля 2025 г.",
+    "inn": "7721025967",
+    "capital": "115 191,30 руб.",
+    "address": "г Пушкино, Ярославское ш, д. 1а, ком. 309/1",
+    "director": "Стрелов Иван Игоревич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959934646",
+      "+74957100852"
+    ],
+    "emails": [
+      "v.nikologorsky@delfincosmetic.com",
+      "info@mezoplast.ru"
+    ],
+    "site": "http://mezoplast.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "730 млн руб.",
+    "profit": "6,4 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7210708",
+    "name": "ООО \"Е.МИ\"",
+    "ogrn": "1146195002700",
+    "registration_date": "07.03.2014",
+    "inn": "6163134280",
+    "capital": "114 864,34 руб.",
+    "address": "город Ростов-на-Дону, Малюгиной ул., д. 102/160, офис 5.5",
+    "director": "Криворотова Екатерина Николаевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79155900600",
+      "+79209787818"
+    ],
+    "emails": [
+      "emi-ryazan@yandex.ru",
+      "marchenko@emi-school.ru"
+    ],
+    "site": "http://emi-official.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "721 млн руб.",
+    "profit": "109 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 721,104,000 руб., тренд: +43%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.2 лет (07.03.2014)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 70
+    }
+  },
+  {
+    "id": "10302052",
+    "name": "ООО \"Трейд+Комфорт\"",
+    "ogrn": "1167746058259",
+    "registration_date": "12.01.2016",
+    "inn": "7733265699",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Сенежская ул, д. 6а, помещ. 1/3",
+    "director": "Глуханько Сергей Валерьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957895302"
+    ],
+    "emails": [
+      "xmon@mail.ru",
+      "v.lyuter@trade-comfort.ru"
+    ],
+    "site": "http://trade-comfort.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "704 млн руб.",
+    "profit": "2,4 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4054745",
+    "name": "АО \"Эфти Косметикс\"",
+    "ogrn": "1037720031546",
+    "registration_date": "01 апреля 2024 г.",
+    "inn": "7720284359",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Электродный пр-д, д. 6 стр. 1, офис №3",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957851913"
+    ],
+    "emails": [
+      "sale@efti.ru",
+      "efti@efti.ru"
+    ],
+    "site": "http://efti.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "699 млн руб.",
+    "profit": "2,7 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4247690",
+    "name": "ООО \"Лаборатория Катрин\"",
+    "ogrn": "1087449007140",
+    "registration_date": "30 марта 2011 г.",
+    "inn": "7449080597",
+    "capital": "10 000 руб.",
+    "address": "город Челябинск, Троицкий тракт, д. 74, офис 10",
+    "director": "Агеев Сергей Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+73512101755",
+      "+73512459914"
+    ],
+    "emails": [
+      "gorbunovas@katrin-lab.ru",
+      "evdokimova_ea@avuar.ru"
+    ],
+    "site": "http://katrin-lab.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "696 млн руб.",
+    "profit": "13 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 695,744,000 руб., тренд: +17%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 17.8 лет (31.07.2008)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 65
+    }
+  },
+  {
+    "id": "4009605",
+    "name": "ООО \"Королёвфарм\"",
+    "ogrn": "1037700105475",
+    "registration_date": "20 марта 2018 г.",
+    "inn": "7731043299",
+    "capital": "60 000 руб.",
+    "address": "город Королёв, Пионерская ул., д.4",
+    "director": "Нужненко Николай Семенович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955132355",
+      "+74956467656"
+    ],
+    "emails": [
+      "frank@korolevpharm.ru",
+      "info@city-finance.ru"
+    ],
+    "site": "http://korolevfarm.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "673 млн руб.",
+    "profit": "11 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "850923",
+    "name": "ООО \"ПКФ \"Две Линии\"",
+    "ogrn": "1022200560612",
+    "registration_date": "01 ноября 2025 г.",
+    "inn": "2227026455",
+    "capital": "8 050 000 руб.",
+    "address": "город Бийск, Социалистическая ул., зд. 11 стр. 1",
+    "director": "Теплов Владимир Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73854303202",
+      "+73854305877"
+    ],
+    "emails": [
+      "nat@dvelinii.ru",
+      "market@dvelinii.ru"
+    ],
+    "site": "http://dvelinii.com/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "668 млн руб.",
+    "profit": "25 млн руб.",
+    "score_data": {
+      "total_score": 62,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 5,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "118 вакансий: Оператор производственной линии, Продавец-консультант, Упаковщик, Другое",
+          "pending_browser": false,
+          "blocked_at": "2026-05-15T07:20:07.873095",
+          "parsed_at": "2026-05-15T07:24:13.759821"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 668,300,000 руб., тренд: +3%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 26.9 лет (17.06.1999)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Теплов Владимир Александрович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269618"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7643017",
+    "name": "ООО \"ПКБК B&B\"",
+    "ogrn": "1157746344865",
+    "registration_date": "16 сентября 2022 г.",
+    "inn": "7724314660",
+    "capital": "50 000 руб.",
+    "address": "город Москва, ул Горбунова, д. 2 стр. 3, э /п/ч комн 1/II/42",
+    "director": "Шелепов Александр Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74999410571",
+      "+79060799323"
+    ],
+    "emails": [
+      "best-clean.byh@mail.ru",
+      "anastasya.b@bnb-company.ru"
+    ],
+    "site": "http://bnb-company.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "658 млн руб.",
+    "profit": "8,9 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4197511",
+    "name": "ЗАО \"Лаборатория Эманси\"",
+    "ogrn": "1027700317710",
+    "registration_date": "14 марта 2013 г.",
+    "inn": "7705388160",
+    "capital": "40 000 руб.",
+    "address": "город Москва, 1-Й Люсиновский пер., д.3б, 1",
+    "director": "Деменко Валентина Ивановна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957978830",
+      "+74957978839"
+    ],
+    "emails": [
+      "emansi@emansi.ru",
+      "info@emansi.ru"
+    ],
+    "site": "http://emansi.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "652 млн руб.",
+    "profit": "55 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5690760",
+    "name": "ООО \"Гридем\"",
+    "ogrn": "1117746395172",
+    "registration_date": "26 января 2026 г.",
+    "inn": "7724790839",
+    "capital": "15 000 руб.",
+    "address": "город Москва, ул Борисовские Пруды, д. 34 к. 1, помещ. 2/1",
+    "director": "Григорчук Елена Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957235331",
+      "+74957235173"
+    ],
+    "emails": [
+      "info@gridem.ru",
+      "info@bisouclub.ru"
+    ],
+    "site": "http://gridem.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "635 млн руб.",
+    "profit": "41 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1581765",
+    "name": "ООО \"Делфин Кемикалс\"",
+    "ogrn": "1027739215481",
+    "registration_date": "16 июня 2025 г.",
+    "inn": "7703283010",
+    "capital": "10 000 руб.",
+    "address": "город Пушкино, Ярославское ш., д. 1а, ком. 405 этаж 4",
+    "director": "Панарин Руслан Геннадьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957257977",
+      "+74959934656"
+    ],
+    "emails": [
+      "m.alehina@delfinrus.com",
+      "info@delfinrus.com"
+    ],
+    "site": "http://delfinrus.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "612 млн руб.",
+    "profit": "6,4 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5731814",
+    "name": "ООО \"Алтэя\"",
+    "ogrn": "1112204003713",
+    "registration_date": "27 августа 2021 г.",
+    "inn": "2204055900",
+    "capital": "2 010 000 руб.",
+    "address": "город Бийск, Социалистическая ул., зд. 11 стр. 1",
+    "director": "Теплов Георгий Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73854303202",
+      "+79059890011"
+    ],
+    "emails": [
+      "lubimova@dvelinii.ru",
+      "market@dvelinii.ru"
+    ],
+    "site": "http://alteya.su/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "604 млн руб.",
+    "profit": "-18 млн руб.",
+    "score_data": {
+      "total_score": 82,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser",
+          "details": "5 вакансий (ООО Век Пром): IT-администратор, финансовый специалист, оператор производственной линии, маркетолог, менеджер по персоналу",
+          "pending_browser": false,
+          "blocked_at": "2026-05-14T19:20:04.844309",
+          "parsed_at": "2026-05-14T19:20:00"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 604,262,000 руб., тренд: +10%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 14.7 лет (31.08.2011)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Теплов Георгий Владимирович",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269603"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7522492",
+    "name": "ООО \"Завод Невохим\"",
+    "ogrn": "1147847426759",
+    "registration_date": "05 мая 2025 г.",
+    "inn": "7814631135",
+    "capital": "8 000 000 руб.",
+    "address": "город Санкт-Петербург, Камышовая ул., д.4 к.1, помещение 7-н",
+    "director": "Бабич Эрнест Васильевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74942494744",
+      "+74942494745"
+    ],
+    "emails": [
+      "spirkina@nevohim.com",
+      "annatereza.ruppel@nevohim.com"
+    ],
+    "site": "http://nevohim.com/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "584 млн руб.",
+    "profit": "1,5 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 583,851,000 руб., тренд: +153%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.4 лет (05.12.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Бабич Эрнест Васильевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271190"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "6160799",
+    "name": "ООО \"Арида Хоум\"",
+    "ogrn": "1127746656400",
+    "registration_date": "01 октября 2025 г.",
+    "inn": "7707783415",
+    "capital": "1 000 000 руб.",
+    "address": "город Москва, Малая Грузинская ул, д. 10 стр. 1",
+    "director": "Хворостянченко Евгений Анатольевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951366940",
+      "+74952111449"
+    ],
+    "emails": [
+      "info@aridahome.ru",
+      "belyaev@aridahome.ru"
+    ],
+    "site": "http://aridahome.ru/",
+    "okved_main": "Производство средств для ароматизации и дезодорирования воздуха и восков",
+    "revenue": "583 млн руб.",
+    "profit": "45 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1252217",
+    "name": "ООО \"Агат-Авто Юг\"",
+    "ogrn": "1107746614601",
+    "registration_date": "15 августа 2018 г.",
+    "inn": "7724756041",
+    "capital": "11 388,71 руб.",
+    "address": "город Москва, ул Подольских Курсантов, д. 24д стр. 3",
+    "director": "Игнатов Вадим Викторович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74953851390",
+      "+74953851581"
+    ],
+    "emails": [
+      "titkova@agat-avto.ru",
+      "info@agat-avto.ru"
+    ],
+    "site": "http://agatauto.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "578 млн руб.",
+    "profit": "13 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2694057",
+    "name": "ООО \"Асана ТМ\"",
+    "ogrn": "1027700245693",
+    "registration_date": "15 апреля 2026 г.",
+    "inn": "7728205278",
+    "capital": "20 400 руб.",
+    "address": "город Москва, Херсонская ул, д. 43 к. 3",
+    "director": "Немчик Андрей Леонидович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74953357322",
+      "+74953353281"
+    ],
+    "emails": [
+      "elena-ks@inbox.ru",
+      "asana.corp@mail.ru"
+    ],
+    "site": "http://asanatm.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "552 млн руб.",
+    "profit": "160 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2585384",
+    "name": "ООО \"Галант Косметик-М\"",
+    "ogrn": "1037739071094",
+    "registration_date": "06 октября 2011 г.",
+    "inn": "7713241795",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Дорожная ул., д. 3 к. 20, эт 4 п II к 12а",
+    "director": "Стрекаловский Михаил Борисович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951337591",
+      "+74957874917"
+    ],
+    "emails": [
+      "info@gkmpro.ru",
+      "info@galant-cosmetic.ru"
+    ],
+    "site": "http://galant-cosmetic.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "550 млн руб.",
+    "profit": "69 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7508920",
+    "name": "ООО \"Фабрика Бытовой Химии\"",
+    "ogrn": "1145249003305",
+    "registration_date": "13 сентября 2019 г.",
+    "inn": "5249134450",
+    "capital": "1 000 000 руб.",
+    "address": "г Дзержинск, Речное ш, д. 33а к. 1",
+    "director": "Оносов Вадим Аркадьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78313209277",
+      "+78313209276"
+    ],
+    "emails": [
+      "fbh2@mail.ru"
+    ],
+    "site": "http://fabh.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "550 млн руб.",
+    "profit": "1,1 млн руб.",
+    "score_data": {
+      "total_score": 57,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 549,517,000 руб., тренд: +8%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.8 лет (09.07.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Оносов Вадим Аркадьевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268340"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1414549",
+    "name": "ООО \"НПО Спецсинтез\"",
+    "ogrn": "1047855181989",
+    "registration_date": "14 ноября 2022 г.",
+    "inn": "7801372081",
+    "capital": "1 000 000 руб.",
+    "address": "город Санкт-Петербург, Индустриальный пр-кт, д. 43 литера К, помещ. 1-н ком. 9",
+    "director": "Стрелкова Эльвира Константиновна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78124164717",
+      "+78126049889"
+    ],
+    "emails": [
+      "director@specsintez.com",
+      "info@specsintez.su"
+    ],
+    "site": "http://specsintez.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "543 млн руб.",
+    "profit": "75 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 543,409,000 руб., тренд: +316%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 21.4 лет (29.12.2004)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Стрелкова Эльвира Константиновна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271201"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "4444949",
+    "name": "ООО \"Интерсэн-Плюс\"",
+    "ogrn": "1037739359250",
+    "registration_date": "16 января 2026 г.",
+    "inn": "7704168309",
+    "capital": "30 000 руб.",
+    "address": "город Мытищи, Силикатная ул, д. 19, ком. 9-13",
+    "director": "Куршин Дмитрий Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959213532",
+      "+78003333532"
+    ],
+    "emails": [
+      "142@isen.ru",
+      "mail@isen.ru"
+    ],
+    "site": "http://isen.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "526 млн руб.",
+    "profit": "4,0 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1298809",
+    "name": "ООО ОПК \"Сибэкохим\"",
+    "ogrn": "1025501243514",
+    "registration_date": "14 марта 2025 г.",
+    "inn": "5506040670",
+    "capital": "100 000 руб.",
+    "address": "город Москва, Погонный проезд, д. 3а, кв. 934",
+    "director": "Исаев Андрей Анатольевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+73812615018",
+      "+73812295120"
+    ],
+    "emails": [
+      "5506040670a@nalog2.e-portal.ru",
+      "info@sibecohim.ru"
+    ],
+    "site": "http://sibecohim.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "503 млн руб.",
+    "profit": "16 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3822955",
+    "name": "ООО\"Фирма Аквалон\"",
+    "ogrn": "1035007213317",
+    "registration_date": "01 декабря 2025 г.",
+    "inn": "5036052918",
+    "capital": "11 500 руб.",
+    "address": "город Подольск, Комсомольская ул., д. 1, помещ. 5, офис 206",
+    "director": "Сафрыгин Юрий Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955042723",
+      "+74967583234"
+    ],
+    "emails": [
+      "marketing@aqualongroup.ru",
+      "pem@aqualongroup.ru"
+    ],
+    "site": "http://aqualongroup.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "489 млн руб.",
+    "profit": "15 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3651828",
+    "name": "ООО \"Гамма Косметик\"",
+    "ogrn": "1065074061337",
+    "registration_date": "25.04.2006",
+    "inn": "5036072262",
+    "capital": "20 814 055 руб.",
+    "address": "город Подольск, 1-й Деловой пр-д, д. 9",
+    "director": "Грибов Евгений Анатольевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955805734",
+      "+74955805735"
+    ],
+    "emails": [
+      "gamma@gammacosmetics.ru",
+      "gamcos@mail.ru"
+    ],
+    "site": "http://gammacosmetics.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "486 млн руб.",
+    "profit": "35 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1211600014450",
+    "name": "ООО \"ПО Волга\"",
+    "ogrn": "1211600014450",
+    "registration_date": "03 июня 2024 г.",
+    "inn": "1633010752",
+    "capital": "500 000 руб.",
+    "address": "Пестречинский р-н, с Кощаково, Комсомольская ул, д. 1м, помещ. 21",
+    "director": "Ахмадеев Ленар Айдарович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78003008972"
+    ],
+    "emails": [
+      "office@tdomvolga.ru"
+    ],
+    "site": "http://поволга.рф/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "468 млн руб.",
+    "profit": "8,7 млн руб.",
+    "score_data": {
+      "total_score": 60,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "Слишком общее название"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 468,211,000 руб., тренд: +14%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 5.2 лет (20.02.2021)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Ахмадеев Ленар Айдарович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268327"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11768270",
+    "name": "ООО \"Каори Стор\"",
+    "ogrn": "1197746272580",
+    "registration_date": "04 декабря 2023 г.",
+    "inn": "7727417216",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Кутузовский пр-кт, д. 36 стр. 3, помещ. 4ц",
+    "director": "Хестанова Екатерина Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74994031650",
+      "+79654377272"
+    ],
+    "emails": [
+      "info@kaoristore.ru"
+    ],
+    "site": "http://kaoristore.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "462 млн руб.",
+    "profit": "38 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3046012",
+    "name": "ООО\"Пэт-Форм\"",
+    "ogrn": "1027802516884",
+    "registration_date": "24 октября 2025 г.",
+    "inn": "7804155991",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, пр-кт Непокорённых, д. 17 к. 4 стр. 1, офис 805",
+    "director": "Волков Сергей Юрьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78124491387",
+      "+78123690942"
+    ],
+    "emails": [
+      "spb@pet-form.ru",
+      "belizna.shelomenceva@mail.ru"
+    ],
+    "site": "http://pet-form.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "456 млн руб.",
+    "profit": "689 тыс. руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7432674",
+    "name": "ООО \"Лайфсиз\"",
+    "ogrn": "1145040009531",
+    "registration_date": "02 марта 2026 г.",
+    "inn": "5040132980",
+    "capital": "10 000 руб.",
+    "address": "город Раменское, деревня Чулково, стр. 1, офис 1",
+    "director": "Сергеев Олег Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956695494",
+      "+74956695694"
+    ],
+    "emails": [
+      "lifesiz@mail.ru",
+      "info@lifesiz.ru"
+    ],
+    "site": "http://lifesiz.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "456 млн руб.",
+    "profit": "31 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1217700540144",
+    "name": "Общество с Ограниченной Ответственностью \"Рикорс\"",
+    "ogrn": "1217700540144",
+    "registration_date": "09 февраля 2026 г.",
+    "inn": "9705161490",
+    "capital": "50 000 руб.",
+    "address": "город Москва, Пятницкая ул, д. 71/5 стр. 3, этаж 2 ком. 5",
+    "director": "Гладышев Александр Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78002504940"
+    ],
+    "emails": [
+      "info@rikors.ru",
+      "vitta_1982@bk.ru"
+    ],
+    "site": "http://rikors.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "442 млн руб.",
+    "profit": "54 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5957374",
+    "name": "ООО \"Эколь\"",
+    "ogrn": "1120268002370",
+    "registration_date": "12 января 2026 г.",
+    "inn": "0268061342",
+    "capital": "260 504 663 руб.",
+    "address": "город Стерлитамак, ул. Бабушкина, д.7",
+    "status": "Действующая организация",
+    "phones": [
+      "+73473295379",
+      "+73473295510"
+    ],
+    "emails": [
+      "agi@soda.ru",
+      "ecole@soda.ru"
+    ],
+    "site": "http://ecole-soda.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "440 млн руб.",
+    "profit": "-63 млн руб.",
+    "score_data": {
+      "total_score": 50,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 440,171,000 руб., тренд: -18%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 13.7 лет (10.09.2012)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": null,
+          "director_position": null,
+          "data_source": "rusprofile_raw"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3338843",
+    "name": "ООО \"Лаборатория Тоскани\"",
+    "ogrn": "1027720000131",
+    "registration_date": "20 января 2026 г.",
+    "inn": "7720265821",
+    "capital": "15 700 руб.",
+    "address": "город Москва, 2-Я Владимирская ул., д.12 к.3",
+    "director": "Соколов Александр Вячеславович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74952808016",
+      "+74952342902"
+    ],
+    "emails": [
+      "anokhina@toskani.ru",
+      "sotskova@martinex.ru"
+    ],
+    "site": "http://toskani.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "436 млн руб.",
+    "profit": "119 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11473632",
+    "name": "ООО Фда Компани",
+    "ogrn": "1185027012587",
+    "registration_date": "21 августа 2023 г.",
+    "inn": "5027265532",
+    "capital": "10 000 руб.",
+    "director": "Исупова Анна Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951994213",
+      "+79165048070"
+    ],
+    "emails": [
+      "buhgalteriafda@yandex.ru",
+      "contract@fdacompany.ru"
+    ],
+    "site": "http://fdacompany.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "429 млн руб.",
+    "profit": "5,2 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10573971",
+    "name": "ООО \"Мидэкс Групп\"",
+    "ogrn": "1163123076368",
+    "registration_date": "10 апреля 2019 г.",
+    "inn": "3123392466",
+    "capital": "6 012 000 руб.",
+    "address": "город Белгород, ул Михайловское шоссе, д. 27а",
+    "director": "Ракитин Дмитрий Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78472236425,доб6",
+      "+78472236426,доб6"
+    ],
+    "emails": [
+      "10@midex.ru.com",
+      "12@midex.ru"
+    ],
+    "site": "http://midex.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "428 млн руб.",
+    "profit": "3,0 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10261429",
+    "name": "ООО \"Терра Пласт\"",
+    "ogrn": "1157847429926",
+    "registration_date": "18 апреля 2025 г.",
+    "inn": "7802555585",
+    "capital": "66 666 666,67 руб.",
+    "address": "город Санкт-Петербург, пр-кт Добролюбова, д. 23 литера А, помещ 8н",
+    "director": "Ильин Денис Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78127482225",
+      "+78126110754"
+    ],
+    "emails": [
+      "info@terraplast.info",
+      "daniil@terraplast.info"
+    ],
+    "site": "http://terraplast.info/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "423 млн руб.",
+    "profit": "491 тыс. руб.",
+    "score_data": {
+      "total_score": 82,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "5 вакансий: Упаковщик (2), Начальник производства (1), Оператор производственной линии (1), Секретарь (1), Сервисный инженер (1)",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:40:33.207483"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 422,918,000 руб., тренд: +6%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 10.4 лет (15.12.2015)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Ильин Денис Николаевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271167"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2449692",
+    "name": "ООО \"Олбо\"",
+    "ogrn": "5077746693206",
+    "registration_date": "18 мая 2020 г.",
+    "inn": "7718640521",
+    "capital": "10 000 руб.",
+    "address": "город Москва, 1-Й Иртышский пр-д, д. 10а стр. 1",
+    "director": "Савенкова Елена Борисовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74959637450",
+      "+74959887689"
+    ],
+    "emails": [
+      "mail@dances.ru",
+      "olbo@ncport.ru"
+    ],
+    "site": "http://dances.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "413 млн руб.",
+    "profit": "1,0 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2741169",
+    "name": "ООО \"РМ\"",
+    "ogrn": "1027802759192",
+    "registration_date": "13.07.1998",
+    "inn": "7805112045",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Промышленная ул., д. 40 литер а, офис 305",
+    "director": "Кузьмин Дмитрий Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79213879703",
+      "+78123253726"
+    ],
+    "emails": [
+      "vilkovskaya.m@vmpauto.com",
+      "zaharova.olga@vmpauto.com"
+    ],
+    "site": "http://vmpauto.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "409 млн руб.",
+    "profit": "41 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 409,314,000 руб., тренд: +14%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 27.8 лет (13.07.1998)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Кузьмин Дмитрий Николаевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271204"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11644549",
+    "name": "ООО \"Фэмили Косметик\"",
+    "ogrn": "1187746994050",
+    "registration_date": "17 марта 2025 г.",
+    "inn": "9717074355",
+    "capital": "100 000 руб.",
+    "address": "город Москва, Рижский пр-д, д. 13, пом I ком 8",
+    "director": "Чуб Наталья Борисовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956427036"
+    ],
+    "emails": [
+      "m.aripovskaya@vilsen.ru",
+      "an@vilsen.ru"
+    ],
+    "site": "http://vilsen.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "387 млн руб.",
+    "profit": "22 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7438761",
+    "name": "ООО \"ПКФ \"Интергрим\"",
+    "ogrn": "1147847313096",
+    "registration_date": "16 марта 2022 г.",
+    "inn": "7805658910",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Ленинский пр-кт, д. 140 литер и, офис 240",
+    "director": "Суворов Александр Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78126459955"
+    ],
+    "emails": [
+      "office@intergrim.spb",
+      "office@intergrim.spb.ru"
+    ],
+    "site": "http://intergrim.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "375 млн руб.",
+    "profit": "18 млн руб.",
+    "score_data": {
+      "total_score": 75,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 10,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: Грузчик",
+          "pending_browser": false,
+          "blocked_at": "2026-05-15T07:40:06.311403",
+          "parsed_at": "2026-05-15T07:40:09.908731"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 374,680,000 руб., тренд: +20%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.7 лет (10.09.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Суворов Александр Александрович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271163"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11642344",
+    "name": "ООО \"Новая Заря\"",
+    "ogrn": "1185007013498",
+    "registration_date": "03 сентября 2025 г.",
+    "inn": "5044113850",
+    "capital": "100 000 руб.",
+    "address": "пгт. Менделеево, Льяловское ш, стр. 5",
+    "director": "Сеничев Илья Владимирович",
+    "status": "Действующая организация",
+    "emails": [
+      "info@newzar.ru"
+    ],
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "371 млн руб.",
+    "profit": "2,9 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2110353",
+    "name": "ООО \"Натуральные Масла\"",
+    "ogrn": "1035008858940",
+    "registration_date": "02 декабря 2024 г.",
+    "inn": "5044028436",
+    "capital": "20 000 руб.",
+    "address": "д Есипово, стр. 8а",
+    "director": "Зорин Владимир Михайлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78005112827",
+      "+79117141090"
+    ],
+    "emails": [
+      "solnatmas@rambler.ru",
+      "info@el-baraka.su"
+    ],
+    "site": "http://натуральныемасла.рф/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "364 млн руб.",
+    "profit": "11 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3260372",
+    "name": "ООО \"Новые Химические Технологии\"",
+    "ogrn": "1064704032337",
+    "registration_date": "12 января 2026 г.",
+    "inn": "4704067746",
+    "capital": "10 000 000 руб.",
+    "address": "Выборгский р-н, гп. Лесогорский, Ленинградское ш., д. 23, помещ. 30",
+    "director": "Ситдиков Айрат Талгатович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78123359944"
+    ],
+    "emails": [
+      "avk@nctrus.com"
+    ],
+    "site": "http://nctrus.com/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "364 млн руб.",
+    "profit": "12 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 363,988,000 руб., тренд: +63%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 19.8 лет (26.07.2006)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Ситдиков Айрат Талгатович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271208"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7159701",
+    "name": "ООО \"Стройбат\"",
+    "ogrn": "1144253001089",
+    "registration_date": "15 августа 2023 г.",
+    "inn": "4253020206",
+    "capital": "1 011 000 руб.",
+    "address": "город Новокузнецк, пр-д Ферросплавный (Кузнецкий Р-Н), д. 15",
+    "director": "Багринцев Евгений Викторович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73843377994",
+      "+73843323110"
+    ],
+    "emails": [
+      "buh@artikline.ru",
+      "nastjnka_555@mail.ru"
+    ],
+    "site": "http://artikline.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "360 млн руб.",
+    "profit": "17 млн руб.",
+    "score_data": {
+      "total_score": 65,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 15,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "8 вакансий: Кассир-операционист (2), Водитель (1), Грузчик (1), Менеджер по продажам (1)",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:28:49.500477"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 360,084,000 руб., тренд: -4%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.2 лет (25.02.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Багринцев Евгений Викторович",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269639"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "975967",
+    "name": "ООО \"Волгоградбытхим\"",
+    "ogrn": "1023402000841",
+    "registration_date": "10 января 2025 г.",
+    "inn": "3435048148",
+    "address": "город Волгоград, ул. Им. Дымченко, д. 18б, офис 5",
+    "director": "Калустов Гарри Михайлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79178341034",
+      "+78443313987"
+    ],
+    "emails": [
+      "buh@vbhim.ru",
+      "buy@vbhim.ru"
+    ],
+    "site": "http://vbhim.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "356 млн руб.",
+    "profit": "14 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 356,487,000 руб., тренд: +6%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 25.1 лет (24.04.2001)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 52
+    }
+  },
+  {
+    "id": "10723062",
+    "name": "ООО \"Олеос\"",
+    "ogrn": "1165074059028",
+    "registration_date": "30 октября 2018 г.",
+    "inn": "5036162830",
+    "capital": "10 000 руб.",
+    "address": "д Бережки, тер. Каскад Парк, д. 51, помещ. 13 ком. 2",
+    "director": "Черствый Филипп Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955404774",
+      "+74957273120"
+    ],
+    "emails": [
+      "t.suvorova@oleos-info.ru",
+      "l.perekopskaya@oleos-info.ru"
+    ],
+    "site": "http://oleos-info.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "350 млн руб.",
+    "profit": "5,4 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10838038",
+    "name": "ООО \"Николь\"",
+    "ogrn": "1165027064674",
+    "registration_date": "03 декабря 2019 г.",
+    "inn": "5040145957",
+    "capital": "500 000 руб.",
+    "address": "город Раменское, село Речицы, ул Речицкий з-д, д. 15, этаж/помещ 2/15",
+    "director": "Бычкова Оксана Владимировна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78007077793",
+      "+74951182499"
+    ],
+    "emails": [
+      "info@nicole-lab.ru",
+      "a.muhordova@nicole-lab.ru"
+    ],
+    "site": "http://nicole-lab.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "349 млн руб.",
+    "profit": "4,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "6124910",
+    "name": "ООО \"Гармония Востока\"",
+    "ogrn": "1127746549281",
+    "registration_date": "20 апреля 2018 г.",
+    "inn": "7714878570",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Барклая ул., д. 13 стр. 1, этаж 5 комната 6",
+    "director": "Балукова Виктория Владимировна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74957306730",
+      "+79175787284"
+    ],
+    "emails": [
+      "blinova@c-univ.ru",
+      "shevtsova@easternharmony.ru"
+    ],
+    "site": "http://easternharmony.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "347 млн руб.",
+    "profit": "2,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11521675",
+    "name": "ООО \"Омега Фарм\"",
+    "ogrn": "1187746724835",
+    "registration_date": "02.08.2018",
+    "inn": "7720438873",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Рязанский пр-кт, д. 75 к. 4, эт №2 пом VI ком №1 оф.18",
+    "director": "Жилин Никита Алексеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79996796926",
+      "+79661315704"
+    ],
+    "emails": [
+      "info@ketoform-apteka.ru",
+      "market@comebag.ru"
+    ],
+    "site": "http://www.rada-baggage.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "344 млн руб.",
+    "profit": "1,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11160136",
+    "name": "ООО \"ПК Стратегия\"",
+    "ogrn": "1177746961435",
+    "registration_date": "14 ноября 2025 г.",
+    "inn": "7725394041",
+    "capital": "20 000 руб.",
+    "address": "город Москва, ул. Речников, д. 19, этаж 2 помещение 10",
+    "director": "Меренков Александр Егорович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79030088566",
+      "+79164992390"
+    ],
+    "emails": [
+      "info@soap.am",
+      "kresla-aleks@mail.ru"
+    ],
+    "site": "http://soap.am/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "343 млн руб.",
+    "profit": "4,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "741219",
+    "name": "ООО \"Френчи Продактс\"",
+    "ogrn": "1027700581072",
+    "registration_date": "20 января 2025 г.",
+    "inn": "7706234123",
+    "capital": "15 566 666 руб.",
+    "address": "город Москва, Варшавское ш, д. 46, помещ. 769б",
+    "director": "Огородов Михаил Рудольфович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74952151067",
+      "+74952151087"
+    ],
+    "emails": [
+      "pinskaya13@mail.ru",
+      "luda@frenchi.ru"
+    ],
+    "site": "http://frenchi.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "342 млн руб.",
+    "profit": "113 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7536496",
+    "name": "ООО \"Сиберина\"",
+    "ogrn": "1154345005726",
+    "registration_date": "13.03.2015",
+    "inn": "4345410862",
+    "capital": "10 000 руб.",
+    "address": "г Киров, Октябрьский пр-кт, д. 22а",
+    "director": "Меринова Елена Анатольевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78332341300",
+      "+78332419050"
+    ],
+    "emails": [
+      "merinova@inbox.ru",
+      "k.selezeneva@availgroup.ru"
+    ],
+    "site": "http://availgroup.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "341 млн руб.",
+    "profit": "86 млн руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 5,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: SMM-менеджер"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 340,600,000 руб., тренд: +40%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.2 лет (13.03.2015)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Меринова Елена Анатольевна",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268306"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "10538208",
+    "name": "ООО \"Мыловаренная Мануфактура \"Куафер\"",
+    "ogrn": "1167746618819",
+    "registration_date": "18 апреля 2024 г.",
+    "inn": "7707369275",
+    "capital": "20 000 руб.",
+    "address": "Дмитровский р-н, пгт. Некрасовский, Северная ул, д. 10",
+    "director": "Кушимова Кристина Валерьевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956422211",
+      "+79852202723"
+    ],
+    "emails": [
+      "findep@kuafer.ru",
+      "info@kuafer.ru"
+    ],
+    "site": "http://kuafer.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "337 млн руб.",
+    "profit": "-64 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3876275",
+    "name": "ООО \"Салонная Косметика+\"",
+    "ogrn": "1027700288274",
+    "registration_date": "07 июля 2025 г.",
+    "inn": "7710391827",
+    "capital": "13 000 руб.",
+    "address": "город Раменское, поселок городского типа Ильинский, Краснознаменная ул, д. 55/1",
+    "director": "Махов Андрей Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78005557909",
+      "+74959887100"
+    ],
+    "emails": [
+      "ishop@cosmetika.ru",
+      "info@cosmetika.ru"
+    ],
+    "site": "http://cosmetika.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "332 млн руб.",
+    "profit": "8,2 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11739708",
+    "name": "ООО \"Кейэнджи Кемикал\"",
+    "ogrn": "1192536010006",
+    "registration_date": "24 февраля 2026 г.",
+    "inn": "2543136576",
+    "capital": "100 000 руб.",
+    "address": "город Владивосток, Шкотовская ул., д. 28, кабинет 6",
+    "director": "Сухоруких Антон Леонидович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74232790779,доб106",
+      "+74232790779"
+    ],
+    "emails": [
+      "g.ljashenko@kngchem.com",
+      "a.sukhorukikh@kngchem.com"
+    ],
+    "site": "http://kngchem.com/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "324 млн руб.",
+    "profit": "70 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1977825",
+    "name": "ЗАО \"Адрия и к\"",
+    "ogrn": "1027801531383",
+    "registration_date": "07 ноября 2023 г.",
+    "inn": "7802035160",
+    "address": "город Санкт-Петербург, 5-й Верхний пер, д. 17 литера а",
+    "director": "Кисаков Денис Кириллович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78126004239",
+      "+74722587030"
+    ],
+    "emails": [
+      "buch@adria.spb.ru",
+      "tk@adria.spb.ru"
+    ],
+    "site": "http://adria.spb.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "315 млн руб.",
+    "profit": "477 тыс. руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10562976",
+    "name": "ООО \"Тонка\"",
+    "ogrn": "1167746678340",
+    "registration_date": "18 апреля 2025 г.",
+    "inn": "7735154391",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Рочдельская ул., д. 15 стр 8, эт 3 пом I ком 4",
+    "director": "Бруман Мира Арифовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79857661289",
+      "+79856404237"
+    ],
+    "emails": [
+      "d.nelubova@tonkaperfumes.ru",
+      "tonkatender2021@gmail.com"
+    ],
+    "site": "http://tonkaperfumes.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "305 млн руб.",
+    "profit": "29 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4063899",
+    "name": "ООО \"Страда\"",
+    "ogrn": "1074312001444",
+    "registration_date": "06.06.2007",
+    "inn": "4312136043",
+    "capital": "20 000 руб.",
+    "address": "город Кирово-Чепецк, Производственная ул., д.6",
+    "director": "Бовыкина Светлана Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79127017074",
+      "+78336192809"
+    ],
+    "emails": [
+      "joy@kccc.ru",
+      "help@joy-magazin.ru"
+    ],
+    "site": "http://alamokompany.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "304 млн руб.",
+    "profit": "662 тыс. руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 15,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "6 вакансий"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 303,750,000 руб., тренд: +16%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 18.9 лет (06.06.2007)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Бовыкина Светлана Александровна",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268347"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1131566",
+    "name": "ООО \"Химрос\"",
+    "ogrn": "1027804192371",
+    "registration_date": "24 мая 2023 г.",
+    "inn": "7806050049",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, ул. Новосёлов, д.8",
+    "director": "Парфенова Наталья Николаевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78124113647",
+      "+78124413647"
+    ],
+    "emails": [
+      "cleanhome@chemrus.ru",
+      "petrova.mv@chemrus.ru"
+    ],
+    "site": "http://cleanhome-pro.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "292 млн руб.",
+    "profit": "20 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 292,280,000 руб., тренд: -15%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 28.9 лет (13.06.1997)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Парфенова Наталья Николаевна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271225"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7565153",
+    "name": "ООО \"Алтсинтез\"",
+    "ogrn": "1142223003834",
+    "registration_date": "03 мая 2024 г.",
+    "inn": "2222823305",
+    "capital": "1 000 000 руб.",
+    "address": "г Барнаул, Ленинградская ул, д. 16, кв. 162",
+    "director": "Руин Вадим Алексеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+73852283838",
+      "+73852282828"
+    ],
+    "emails": [
+      "000_fto@mail.ru",
+      "609535@bk.ru"
+    ],
+    "site": "http://altsintez.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "291 млн руб.",
+    "profit": "2,4 млн руб.",
+    "score_data": {
+      "total_score": 60,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 10,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: Менеджер по продажам",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:29:09.557860"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 290,832,000 руб., тренд: -1%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 12.1 лет (31.03.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Руин Вадим Алексеевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269646"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3765092",
+    "name": "ООО \"Алфит Плюс\"",
+    "ogrn": "1072222002797",
+    "registration_date": "16 апреля 2026 г.",
+    "inn": "2222063559",
+    "capital": "10 000 руб.",
+    "address": "город Барнаул, ул. Германа Титова, д. 35/1",
+    "director": "Корепанов Валерий Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74996474271",
+      "+73912233011"
+    ],
+    "emails": [
+      "alfitplus@mail.ru",
+      "anton.kozitsyn@alfitplus.ru"
+    ],
+    "site": "http://alfitplus.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "287 млн руб.",
+    "profit": "85 млн руб.",
+    "score_data": {
+      "total_score": 60,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser",
+          "details": "0 вакансий на hh.ru (поиск: Алфит Плюс косметика)",
+          "pending_browser": false,
+          "parsed_at": "2026-05-14T19:22:00"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 286,507,000 руб., тренд: +20%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 19.1 лет (03.04.2007)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Корепанов Валерий Сергеевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269614"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1203400012408",
+    "name": "ООО \"Вириди Групп\"",
+    "ogrn": "1203400012408",
+    "registration_date": "18.11.2020",
+    "inn": "3435139846",
+    "capital": "25 000 руб.",
+    "address": "город Волжский, ул. Александрова, д. 100б",
+    "director": "Ваганов Валентин Валерьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79275358050"
+    ],
+    "emails": [
+      "info@viridi.su"
+    ],
+    "site": "http://viridi.su/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "286 млн руб.",
+    "profit": "514 тыс. руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 285,641,000 руб., тренд: +52%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 5.5 лет (18.11.2020)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 60
+    }
+  },
+  {
+    "id": "2324185",
+    "name": "ООО \"ХБО \"Вита\"",
+    "ogrn": "1027809229073",
+    "registration_date": "20 октября 2025 г.",
+    "inn": "7825119169",
+    "capital": "20 000 руб.",
+    "address": "город Санкт-Петербург, Старопутиловский вал, д.7 к.2, литер а",
+    "director": "Борц Михаил Самуилович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78123652600",
+      "+79052203881"
+    ],
+    "emails": [
+      "sales@preobrajenie.com",
+      "sales@cosmevita.ru"
+    ],
+    "site": "http://cosmevita.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "280 млн руб.",
+    "profit": "17 млн руб.",
+    "score_data": {
+      "total_score": 85,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 25,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "2 вакансии: Упаковщик/комплектовщик (1), Другое (1)",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:41:18.315836"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 280,302,000 руб., тренд: +35%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 23.4 лет (04.12.2002)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Борц Михаил Самуилович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271175"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "6890855",
+    "name": "ООО \"Вивакосметик\"",
+    "ogrn": "1135043002489",
+    "registration_date": "24.05.2013",
+    "inn": "5037008693",
+    "capital": "50 000 руб.",
+    "address": "г Протвино, Железнодорожная ул, д. 14 стр. 1, помещ. 108",
+    "director": "Жданов Сергей Викторович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79099396981"
+    ],
+    "emails": [
+      "liana.t@aravia-prof.ru",
+      "glavbuh@aravia-prof.ru"
+    ],
+    "site": "http://aravia-prof.ru/",
+    "okved_main": "&quot;Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств&quot;",
+    "revenue": "259 млн руб.",
+    "profit": "4,9 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "6596180",
+    "name": "ООО \"НПО ЗНСП\"",
+    "ogrn": "1126194010645",
+    "registration_date": "15.10.2012",
+    "inn": "6162063132",
+    "capital": "100 000 руб.",
+    "address": "город Ростов-на-Дону, Орская ул., д.31в, 10",
+    "director": "Орехов Геннадий Павлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78633332216",
+      "+78633332209"
+    ],
+    "emails": [
+      "info@znsp.ru",
+      "npo_znsp@mail.ru"
+    ],
+    "site": "http://znsp.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "253 млн руб.",
+    "profit": "4,5 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 17,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 252,533,000 руб., тренд: +6%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 13.6 лет (15.10.2012)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 57
+    }
+  },
+  {
+    "id": "1207800142330",
+    "name": "ООО \"Алмеа\"",
+    "ogrn": "1207800142330",
+    "registration_date": "08 декабря 2023 г.",
+    "inn": "7838093479",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, наб. Реки Мойки, д. 58 литер а, помещ. 14-н комната 4",
+    "director": "Громов Григорий Георгиевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78005550394",
+      "+78005550395"
+    ],
+    "emails": [
+      "anna.t@almea.ru",
+      "info@almea.ru"
+    ],
+    "site": "http://almea.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "251 млн руб.",
+    "profit": "17 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 251,479,000 руб., тренд: -21%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 5.5 лет (30.10.2020)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Громов Григорий Георгиевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271193"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1553225",
+    "name": "АО \"Бахташ\"",
+    "ogrn": "1022200554023",
+    "registration_date": "11 января 2021 г.",
+    "inn": "2227002253",
+    "capital": "154 542 руб.",
+    "address": "город Бийск, Социалистическая ул., д. 1, ком. 33",
+    "director": "Никулин Вячеслав Васильевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+73854305976",
+      "+73854305878"
+    ],
+    "emails": [
+      "xn2000@inbox.ru",
+      "bahtash@mail.biysk.ru"
+    ],
+    "site": "http://mail.biysk.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "248 млн руб.",
+    "profit": "3,3 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_blocked_headed",
+          "details": "hh.ru blocked (Cloudflare detects headless even with xvfb)",
+          "pending_browser": true,
+          "blocked_at": "2026-05-16T07:00:16.981731"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 247,567,000 руб., тренд: +0%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 34.4 лет (25.12.1991)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Никулин Вячеслав Васильевич",
+          "director_position": "исполнительный директор",
+          "data_source": "rusprofile_raw"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1227700500928",
+    "name": "ООО \"Лист\"",
+    "ogrn": "1227700500928",
+    "registration_date": "20 сентября 2023 г.",
+    "inn": "9703103165",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Большой Трёхгорный пер, д. 11 стр. 2",
+    "director": "Азаров Дмитрий Юлиевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78005004130"
+    ],
+    "emails": [
+      "4azarov@gmail.com"
+    ],
+    "site": "http://oomph.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "246 млн руб.",
+    "profit": "-35 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3561265",
+    "name": "ООО Лаборатория \"Биоритм\"",
+    "ogrn": "1026604952241",
+    "registration_date": "03 апреля 2026 г.",
+    "inn": "6660067933",
+    "capital": "31 000 руб.",
+    "address": "город Екатеринбург, ул. Фронтовых Бригад, соор 19, офис 235",
+    "director": "Пашкевич Казимир Иосифович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73432148045",
+      "+73433740663"
+    ],
+    "emails": [
+      "bior@tantra.ural.ru",
+      "formulator@bior.ru"
+    ],
+    "site": "http://bior.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "243 млн руб.",
+    "profit": "-56 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "3935510",
+    "name": "АО НПО \"Новодез\"",
+    "ogrn": "1027739313690",
+    "registration_date": "06 июня 2018 г.",
+    "inn": "7716207961",
+    "address": "тер. Автодороги Ногинск-Боровково-Стромынь-Крест, км 5-Ый, д. 6 стр. 4, кабинет 69",
+    "director": "Барков Вячеслав Валерьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+74991876225",
+      "+74991876155"
+    ],
+    "emails": [
+      "info@novodez.ru",
+      "nd@novodez.ru"
+    ],
+    "site": "http://bonaderm.ru/",
+    "okved_main": "Производство органических поверхностно-активных веществ, кроме мыла",
+    "revenue": "237 млн руб.",
+    "profit": "-27 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1215000075388",
+    "name": "ООО \"Нью Скин Лаб\"",
+    "ogrn": "1215000075388",
+    "registration_date": "01 августа 2023 г.",
+    "inn": "5047253969",
+    "capital": "10 000 руб.",
+    "address": "г Долгопрудный, ул Якова Гунина, зд. 1, помещ. 1",
+    "director": "Савицкий Станислав Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79063570510",
+      "+74996771776"
+    ],
+    "emails": [
+      "info@korobov77.ru",
+      "zelles@mail.ru"
+    ],
+    "site": "http://korobov77.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "235 млн руб.",
+    "profit": "6,8 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11213509",
+    "name": "ООО \"МДП\"",
+    "ogrn": "1179102026465",
+    "registration_date": "20 января 2025 г.",
+    "inn": "9102236322",
+    "capital": "10 525 руб.",
+    "address": "город Симферополь, Балаклавская ул, зд. 68, ком. 85",
+    "director": "Мирошниченко Инна Валериевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79787517034"
+    ],
+    "emails": [
+      "domprirody2011@gmail.com",
+      "info@domprirody.com"
+    ],
+    "site": "http://domprirody.com/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "230 млн руб.",
+    "profit": "37 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 230,178,000 руб., тренд: +47%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 8.6 лет (25.10.2017)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 60
+    }
+  },
+  {
+    "id": "5918212",
+    "name": "ООО \"Аделейд\"",
+    "ogrn": "1117746917683",
+    "registration_date": "09 января 2025 г.",
+    "inn": "7718866960",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Бойцовая ул, д. 22, помещение V,2эт. ком.8, оф.а7",
+    "director": "Александров Александр Михайлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74953634027",
+      "+79687937773"
+    ],
+    "emails": [
+      "adelade@mail.ru",
+      "info@adelade.ru"
+    ],
+    "site": "http://adelade.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "229 млн руб.",
+    "profit": "103 тыс. руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4112258",
+    "name": "ООО \"Абар\"",
+    "ogrn": "1022601449023",
+    "registration_date": "06 мая 2024 г.",
+    "inn": "2630010347",
+    "capital": "20 000 руб.",
+    "address": "Минераловодский район, город Минеральные Воды, Рабочая ул., д. 1а",
+    "director": "Кокнаев Олег Анатольевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78792257077",
+      "+78792257055"
+    ],
+    "emails": [
+      "abar-buh@mail.ru",
+      "abar26@mail.ru"
+    ],
+    "site": "http://абар.рф/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "226 млн руб.",
+    "profit": "9,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11111942",
+    "name": "ООО \"Миимэм\"",
+    "ogrn": "1177746827400",
+    "registration_date": "31.07.2017",
+    "inn": "7714998108",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Скаковая ул, д. 32 стр. 2, этаж/помещ. 8/IX ком. 24",
+    "director": "Ведерникова Зульфия Ханифовна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951281503",
+      "+74954096605"
+    ],
+    "emails": [
+      "info@iat-education.ru",
+      "datacell@yandex.ru"
+    ],
+    "site": "http://iat-education.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "224 млн руб.",
+    "profit": "18 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10577244",
+    "name": "ООО \"Крыгина Косметикс\"",
+    "ogrn": "1167746726740",
+    "registration_date": "02.08.2016",
+    "inn": "9721009486",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Нащокинский пер, д. 10",
+    "director": "Крыгина Елена Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79651132240",
+      "+79167097407"
+    ],
+    "emails": [
+      "buh@elenakrygina.com",
+      "atrahimovich@mail.ru"
+    ],
+    "site": "http://elenakrygina.com/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "222 млн руб.",
+    "profit": "1,1 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2033904",
+    "name": "ООО \"Мико\"",
+    "ogrn": "1094345019691",
+    "registration_date": "10 апреля 2025 г.",
+    "inn": "4345267637",
+    "capital": "100 000 000 руб.",
+    "address": "г Киров, ул Северное Кольцо, д. 54/15",
+    "director": "Матанцева Екатерина Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74999384601",
+      "+78332211243"
+    ],
+    "emails": [
+      "gb@mi-ko.org",
+      "info@mi-ko.org"
+    ],
+    "site": "http://mi-ko.org/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "222 млн руб.",
+    "profit": "7,6 млн руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "3 вакансии"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 221,652,000 руб., тренд: -9%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 16.5 лет (23.11.2009)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Матанцева Екатерина Александровна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268350"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "7635577",
+    "name": "ООО ПК \"Империал\"",
+    "ogrn": "1155020000794",
+    "registration_date": "17.04.2015",
+    "inn": "5020078220",
+    "capital": "10 000 руб.",
+    "address": "г Химки, Рабочая ул, д. 2а, помещ. 3",
+    "director": "Зимина Анастасия Владимировна",
+    "status": "Действующая организация",
+    "phones": [
+      "+79779350229",
+      "+79178841088"
+    ],
+    "emails": [
+      "manager@pkimperial.ru",
+      "kresla-aleks@mail.ru"
+    ],
+    "site": "http://pkimperial.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "218 млн руб.",
+    "profit": "8,7 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "4032918",
+    "name": "ООО \"Фитопром\"",
+    "ogrn": "1067746653611",
+    "registration_date": "31.05.2006",
+    "inn": "7718588141",
+    "capital": "10 000 руб.",
+    "address": "город Москва, Колодезный пер, д. 2а стр. 1, пом XVII эт 3, ком 19",
+    "director": "Харламенко Виктор Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74956412808",
+      "+74956610389"
+    ],
+    "emails": [
+      "79161331688@ya.ru",
+      "888is@mail.ru"
+    ],
+    "site": "http://kora.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "212 млн руб.",
+    "profit": "6,5 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7641128",
+    "name": "ООО \"Южное Сияние\"",
+    "ogrn": "1152311009234",
+    "registration_date": "07 декабря 2023 г.",
+    "inn": "2311192980",
+    "capital": "10 000 руб.",
+    "address": "город Краснодар, Аэродромная ул., д. 19, офис 37",
+    "director": "Коломоец Алексей Алексеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79891980330",
+      "+78003339209"
+    ],
+    "emails": [
+      "1980330@mail.ru",
+      "4318033@mail.ru"
+    ],
+    "site": "http://forest-clean.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "208 млн руб.",
+    "profit": "4,7 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 207,905,000 руб., тренд: -7%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 10.9 лет (04.06.2015)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 50
+    }
+  },
+  {
+    "id": "1123483",
+    "name": "ООО Компания \"Флора\"",
+    "ogrn": "1066320176977",
+    "registration_date": "17 февраля 2025 г.",
+    "inn": "6322035954",
+    "capital": "10 000 руб.",
+    "address": "Ставропольский р-н, с Жигули, ул Красное Поселение, зд. 32",
+    "director": "Олейчук Дмитрий Михайлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78482238870",
+      "+78482238877"
+    ],
+    "emails": [
+      "florabyh@yandex.ru",
+      "flora.zakup@yandex.ru"
+    ],
+    "site": "http://floratlt.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "201 млн руб.",
+    "profit": "2,6 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2044609",
+    "name": "ООО \"Щекиноазот-БХ\"",
+    "ogrn": "1077151000211",
+    "registration_date": "18 ноября 2021 г.",
+    "inn": "7118818354",
+    "capital": "100 000 руб.",
+    "address": "Щекинский район, рабочий поселок Первомайский, Симферопольская ул, д. 7, офис 200",
+    "director": "Смирнов Игорь Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74875196829",
+      "+79157875755"
+    ],
+    "emails": [
+      "evu@azot.net",
+      "gtvi@azot.net"
+    ],
+    "site": "http://bh.n-azot.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "199 млн руб.",
+    "profit": "2,6 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "9256118",
+    "name": "ООО \"Арго-Фарм\"",
+    "ogrn": "1146330003731",
+    "registration_date": "12 января 2018 г.",
+    "inn": "6330063440",
+    "capital": "10 000 руб.",
+    "address": "город Чапаевск, ул. Гайдара, д.7",
+    "director": "Умрихин Денис Юрьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78462675562",
+      "+79277279861"
+    ],
+    "emails": [
+      "info@argo-pharm.ru",
+      "argo-samara@yandex.ru"
+    ],
+    "site": "http://argo-pharm.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "199 млн руб.",
+    "profit": "42 млн руб.",
+    "score_data": {
+      "total_score": 75,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 10,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: Коммерческий директор (CCO)"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 198,888,000 руб., тренд: +16%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.6 лет (06.10.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Умрихин Денис Юрьевич",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268311"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "10342912",
+    "name": "ООО \"Ева Пром\"",
+    "ogrn": "1167746132674",
+    "registration_date": "27 июля 2020 г.",
+    "inn": "7723429860",
+    "capital": "20 000 руб.",
+    "address": "город Москва, Южнопортовая ул., д. 9 стр. 13",
+    "director": "Рудиков Валентин Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79646400152"
+    ],
+    "emails": [
+      "accounts@aromrus.com"
+    ],
+    "site": "http://aromrus.com/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "196 млн руб.",
+    "profit": "1,4 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10494367",
+    "name": "ООО \"Косметические Решения\"",
+    "ogrn": "1167746509589",
+    "registration_date": "09 марта 2023 г.",
+    "inn": "7720341952",
+    "capital": "20 000 руб.",
+    "address": "город Москва, Электродная ул., д. 9б",
+    "director": "Чернов Владимир Семенович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74953571595"
+    ],
+    "emails": [
+      "zakaz@cosmetic-solutions.ru"
+    ],
+    "site": "https://cosmetic-solutions.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "193 млн руб.",
+    "profit": "21 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1349768",
+    "name": "АО \"Реалкосметикс\"",
+    "ogrn": "1105040005487",
+    "registration_date": "19 июня 2019 г.",
+    "inn": "5040101004",
+    "capital": "8 600 000 руб.",
+    "address": "Раменский р-н, г Раменское, Прямолинейная ул, д. 26 к. 4",
+    "director": "Сергеев Егор Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74953693080",
+      "+74955894150"
+    ],
+    "emails": [
+      "v.putilov@realcosmetics.net",
+      "mail@realcosmetics.net"
+    ],
+    "site": "http://rcs-cosmetics.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "186 млн руб.",
+    "profit": "7,7 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "11630901",
+    "name": "ООО \"Бьюти Сервис\"",
+    "ogrn": "1187746965670",
+    "registration_date": "28.11.2018",
+    "inn": "7726443894",
+    "capital": "40 816,33 руб.",
+    "address": "город Москва, ш. Киевское, км 22-Й, д. 4 стр. 2, помещ. 1",
+    "director": "Шейдин Даниил Викторович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79015475555"
+    ],
+    "emails": [
+      "service-beauty@mail.ru"
+    ],
+    "site": "http://service-beauty.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "178 млн руб.",
+    "profit": "9,6 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "657015",
+    "name": "ООО \"Лаборатория Косметики\"Аркадия\"",
+    "ogrn": "1037821033634",
+    "registration_date": "13 апреля 2018 г.",
+    "inn": "7810203361",
+    "address": "город Санкт-Петербург, ул Коли Томчака, д. 25 литера Б, помещ. 14н, комната 12",
+    "director": "Арапова Полина Олеговна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78123699691",
+      "+78124487678"
+    ],
+    "emails": [
+      "sveshnikova@arkadia.spb.ru",
+      "4985080@mail.ru"
+    ],
+    "site": "http://arkadia.spb.ru/",
+    "okved_main": "&quot;Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств&quot;",
+    "revenue": "176 млн руб.",
+    "profit": "31 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 176,378,000 руб., тренд: -7%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 25.8 лет (09.08.2000)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Арапова Полина Олеговна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271218"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2731196",
+    "name": "ООО ПКФ \" Ривайвел \"",
+    "ogrn": "1025403662591",
+    "registration_date": "18 февраля 2025 г.",
+    "inn": "5408128422",
+    "capital": "10 000 руб.",
+    "address": "Ривайвел \" город Новосибирск, ул Кутателадзе, д. 4",
+    "director": "Плотников Владислав Львович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73833329330",
+      "+73833499855"
+    ],
+    "emails": [
+      "revival@mail.nsk.ru",
+      "info@revival-nsk.ru"
+    ],
+    "site": "http://revival-nsk.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "174 млн руб.",
+    "profit": "30 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "20343",
+    "name": "ООО \"Эко-Стандарт-к\"",
+    "ogrn": "1025501257286",
+    "registration_date": "02 апреля 2026 г.",
+    "inn": "5506041561",
+    "capital": "10 000 руб.",
+    "address": "г. Омск, 36-Я Северная ул., д. 5/2, офис 20",
+    "director": "Мещеряков Александр Михайлович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73812681473",
+      "+73812682466"
+    ],
+    "emails": [
+      "5506041561a@nalog2.e-portal.ru",
+      "dir@ekostand.ru"
+    ],
+    "site": "http://ekostand.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "171 млн руб.",
+    "profit": "-20 млн руб.",
+    "score_data": {
+      "total_score": 45,
+      "passed": false,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:29:29.474899"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 171,254,000 руб., тренд: -13%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 25.6 лет (25.09.2000)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Мещеряков Александр Михайлович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269650"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3753204",
+    "name": "ООО ЧЗБХ \"Визирь Компани\"",
+    "ogrn": "1027402553353",
+    "registration_date": "13 мая 2024 г.",
+    "inn": "7448034774",
+    "address": "г Челябинск, Комсомольский пр-кт, д. 122, помещ. 7",
+    "director": "Абдрахманова Юлия Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+73512543958",
+      "+73517347045"
+    ],
+    "emails": [
+      "vizir_office@chzbh.ru",
+      "barhat@chzbh.ru"
+    ],
+    "site": "http://chzbh.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "161 млн руб.",
+    "profit": "2,0 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7331427",
+    "name": "АО \"Комбинат \"Крымская Роза\"",
+    "ogrn": "1149102126392",
+    "registration_date": "02 декабря 2024 г.",
+    "inn": "9109006582",
+    "capital": "3 909 715,20 руб.",
+    "address": "Симферопольский район, село Чайкино, Заводская ул, д. 8",
+    "director": "Гладун Иван Игоревич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79789378572",
+      "+79788465980"
+    ],
+    "emails": [
+      "krimroza@ukr.net",
+      "krymroza2017@mail.ru"
+    ],
+    "site": "http://www.krimroza.com/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "159 млн руб.",
+    "profit": "30 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 106,346,000 руб., тренд: -47%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 29.6 лет (27.09.1996)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЮФО"
+        },
+        "lpr": {
+          "director_name": "Гладун Иван Игоревич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3753106",
+    "name": "ООО \"Клеона\"",
+    "ogrn": "1094632010461",
+    "registration_date": "02 апреля 2021 г.",
+    "inn": "4632113415",
+    "capital": "10 000 руб.",
+    "address": "г Курск, пер Шоссейный 2-Й, зд. 21г",
+    "director": "Кондратюк Валентина Павловна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74712325435",
+      "+74712770355"
+    ],
+    "emails": [
+      "k-kleona@list.ru",
+      "k-kleona@mail.ru"
+    ],
+    "site": "http://kleona.com/",
+    "okved_main": "&quot;Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств&quot;",
+    "revenue": "137 млн руб.",
+    "profit": "21 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "1785659",
+    "name": "ООО \"ЦНИ\"",
+    "ogrn": "1042305696289",
+    "registration_date": "30 января 2018 г.",
+    "inn": "2310093827",
+    "capital": "10 000 руб.",
+    "address": "г Краснодар, ул Им. Демуса М.Н., д. 36/1, помещ. 2",
+    "director": "Минц Анна Дмитриевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78612051020",
+      "+73432425467"
+    ],
+    "emails": [
+      "comm@cni.ru",
+      "info@cni.ru"
+    ],
+    "site": "http://cni.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "133 млн руб.",
+    "profit": "2,6 млн руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 132,746,000 руб., тренд: +32%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 21.9 лет (11.06.2004)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 65
+    }
+  },
+  {
+    "id": "11471220",
+    "name": "ООО \"Ботавикос\"",
+    "ogrn": "1187746563091",
+    "registration_date": "13.06.2018",
+    "inn": "7724444081",
+    "capital": "30 000 руб.",
+    "address": "город Москва, Каширское ш, д. 3 к. 2 стр. 4, этаж 4 ком. 1",
+    "director": "Вершигрук Яна Валерьевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951501826"
+    ],
+    "emails": [
+      "pm@botavikos.ru"
+    ],
+    "site": "http://botavikos.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "131 млн руб.",
+    "profit": "5,5 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "5653571",
+    "name": "ООО \"Черный Бриллиант\"",
+    "ogrn": "1115032003371",
+    "registration_date": "16 ноября 2023 г.",
+    "inn": "5032237604",
+    "capital": "10 000 руб.",
+    "address": "тер Звенигородское Шоссе, км 33-Й, стр. 2/1",
+    "director": "Мазлум Анвар Туфик",
+    "status": "Действующая организация",
+    "phones": [
+      "+79262066068",
+      "+79266035566"
+    ],
+    "emails": [
+      "n.penkova@eurotrade-group.ru"
+    ],
+    "site": "http://bblack.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "123 млн руб.",
+    "profit": "11 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "7257281",
+    "name": "ООО \"Бодитон\"",
+    "ogrn": "1145476079022",
+    "registration_date": "17 июня 2024 г.",
+    "inn": "5404515325",
+    "capital": "20 000 руб.",
+    "address": "г Новосибирск, ул Титова, зд. 22а, офис 601",
+    "director": "Теряева Мария Евгеньевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74952267003",
+      "+73832997723"
+    ],
+    "emails": [
+      "ivanov@post.ru",
+      "bodyton@inbox.ru"
+    ],
+    "site": "http://bodyton.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "121 млн руб.",
+    "profit": "14 млн руб.",
+    "score_data": {
+      "total_score": 80,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 25,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "2 вакансии: Оператор производственной линии, Уборщица",
+          "pending_browser": false,
+          "parsed_at": "2026-05-15T07:24:48.654096"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 120,500,000 руб., тренд: -22%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 11.9 лет (24.06.2014)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СФО"
+        },
+        "lpr": {
+          "director_name": "Теряева Мария Евгеньевна",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.269622"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1797547",
+    "name": "ООО \"Савонри\"",
+    "ogrn": "1057812658342",
+    "registration_date": "27 февраля 2017 г.",
+    "inn": "7807308830",
+    "capital": "10 000 руб.",
+    "address": "город Санкт-Петербург, Якорная ул., д. 12 к. 1 литер а, пом. 1-н, ч.п. 41",
+    "director": "Казаринов Евгений Николаевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+78124489915",
+      "+78129226744"
+    ],
+    "emails": [
+      "info@optsoap.ru",
+      "9119716295@mail.ru"
+    ],
+    "site": "http://savonryshop.ru/",
+    "okved_main": "Производство мыла и моющих средств, чистящих и полирующих средств",
+    "revenue": "117 млн руб.",
+    "profit": "-931 тыс. руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих средств, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 117,183,000 руб., тренд: -31%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 20.6 лет (18.10.2005)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Казаринов Евгений Николаевич",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271228"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "1207700194602",
+    "name": "ООО \"Продива\"",
+    "ogrn": "1207700194602",
+    "registration_date": "16.06.2020",
+    "inn": "9718157251",
+    "capital": "15 000 руб.",
+    "address": "город Москва, 2-Й Иртышский пр-д, д. 4б стр 4, этаж/каб 2/1",
+    "director": "Стефанович Ирина Евгеньевна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74951182024"
+    ],
+    "emails": [
+      "info@prodiva.ru"
+    ],
+    "site": "http://prodiva.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "113 млн руб.",
+    "profit": "32 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "6996506",
+    "name": "ООО \"Выдумщики\"",
+    "ogrn": "1134633000941",
+    "registration_date": "03 декабря 2021 г.",
+    "inn": "4633035424",
+    "capital": "10 000 руб.",
+    "address": "город Железногорск, мкр Промплощадка-4, зд. 5",
+    "director": "Шенеман Алексей Вячеславович",
+    "status": "Действующая организация",
+    "phones": [
+      "+74955146851",
+      "+74955421540"
+    ],
+    "emails": [
+      "4633035424_463301001@eo.tensor.ru",
+      "buh@vidumshiki.ru"
+    ],
+    "site": "http://vidumshiki.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "111 млн руб.",
+    "profit": "-24 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "10790747",
+    "name": "ООО \"Профи Милл\"",
+    "ogrn": "1166952074024",
+    "registration_date": "22 апреля 2022 г.",
+    "inn": "6949108986",
+    "capital": "100 000 руб.",
+    "address": "г. Тверь, ул. Бочкина, д. 23, офис 108",
+    "director": "Баранов Павел Сергеевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79149478664",
+      "+79109303000"
+    ],
+    "emails": [
+      "prod@profymill.ru",
+      "info@profymill.ru"
+    ],
+    "site": "http://profymill.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "107 млн руб.",
+    "profit": "-66 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "560822",
+    "name": "ООО \"Регион-с\"",
+    "ogrn": "1095249001957",
+    "registration_date": "21.04.2009",
+    "inn": "5249101084",
+    "capital": "10 000 руб.",
+    "address": "г Дзержинск, Восточное ш, зд. 148а",
+    "director": "Кудрявцев Андрей Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78313272018",
+      "+78313218396"
+    ],
+    "emails": [
+      "ais@t-s.ru"
+    ],
+    "site": "http://t-s.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "106 млн руб.",
+    "profit": "-80 млн руб.",
+    "score_data": {
+      "total_score": 65,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 20,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "4 вакансии"
+        },
+        "revenue": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 106,021,000 руб., тренд: -2%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 17.1 лет (21.04.2009)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Кудрявцев Андрей Александрович",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268359"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "3949179",
+    "name": "ООО \"Глянцмастер\"",
+    "ogrn": "1046604384958",
+    "registration_date": "03 ноября 2016 г.",
+    "inn": "6672162250",
+    "capital": "20 000 руб.",
+    "address": "г Екатеринбург, ул Щорса, стр. 7, офис 334",
+    "director": "Орлов Виталий Валентинович",
+    "status": "Действующая организация",
+    "phones": [
+      "+73432149058",
+      "+73432605083"
+    ],
+    "emails": [
+      "anm@glmaster.ru",
+      "pkm@glmaster.ru"
+    ],
+    "site": "http://glmaster.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "94 млн руб.",
+    "profit": "863 тыс. руб.",
+    "score_data": {
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 10,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "hh.ru недоступен через curl — требуется browser"
+        },
+        "revenue": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 94,422,000 руб., тренд: -9%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 22.2 лет (20.02.2004)"
+        },
+        "region": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ЦФО — неопределён"
+        }
+      },
+      "total_score": 40
+    }
+  },
+  {
+    "id": "11761224",
+    "name": "ООО \"М9 Фарм\"",
+    "ogrn": "1196313033795",
+    "registration_date": "14 апреля 2025 г.",
+    "inn": "6321458227",
+    "capital": "200 000 руб.",
+    "address": "г Тольятти, Южное ш, влд. 14 стр. 3, помещ. 31, 32",
+    "director": "Сорокин Александр Александрович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79674850782"
+    ],
+    "emails": [
+      "a@nmt-9.com"
+    ],
+    "site": "http://nmt-9.com/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "77 млн руб.",
+    "profit": "-1,2 млн руб.",
+    "score_data": {
+      "total_score": 70,
+      "passed": true,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": 10,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "1 вакансия: Инженер ПТО"
+        },
+        "revenue": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 76,607,000 руб., тренд: +20%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 7.1 лет (10.04.2019)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Сорокин Александр Александрович",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268319"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "2081138",
+    "name": "ООО \"Гармония\"",
+    "ogrn": "1037828018821",
+    "registration_date": "05 марта 2019 г.",
+    "inn": "7813149391",
+    "capital": "1 500 200 руб.",
+    "address": "город Санкт-Петербург, поселок Металлострой, На Металлострой дор., д. 5 литер а, помещ. 9н",
+    "director": "Захарова Елена Александровна",
+    "status": "Действующая организация",
+    "phones": [
+      "+78122264936",
+      "+78123725994"
+    ],
+    "emails": [
+      "9112143242@mail.ru",
+      "9500468149@mail.ru"
+    ],
+    "site": "http://biofen.ru/",
+    "okved_main": "Производство парфюмерных и косметических средств",
+    "revenue": "66 млн руб.",
+    "profit": "2,5 млн руб.",
+    "score_data": {
+      "total_score": 0,
+      "passed": null,
+      "blocks": {
+        "okved": {
+          "score": 20,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство парфюмерных и косметических средств"
+        },
+        "headcount": {
+          "score": null,
+          "max": 30,
+          "data_source": "hh.ru_pending",
+          "details": "Требуется парсинг вакансий с hh.ru"
+        },
+        "revenue": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 65,712,000 руб., тренд: -25%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 24.9 лет (03.07.2001)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "СЗФО"
+        },
+        "lpr": {
+          "director_name": "Захарова Елена Александровна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.271221"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "6691402",
+    "name": "ООО \"ПК Ижсинтез-Химпром\"",
+    "ogrn": "1131841000466",
+    "registration_date": "03 октября 2013 г.",
+    "inn": "1841030823",
+    "capital": "10 000 руб.",
+    "address": "г. Ижевск, ул. Орджоникидзе, д. 2",
+    "director": "Макариков Андрей Владимирович",
+    "status": "Действующая организация",
+    "phones": [
+      "+78002501813",
+      "+79195031785"
+    ],
+    "emails": [
+      "anna@pk-izhsintez.ru",
+      "marketing@pk-izhsintez.ru"
+    ],
+    "site": "http://pk-izhsintez.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "62 млн руб.",
+    "profit": "31 млн руб.",
+    "score_data": {
+      "total_score": 45,
+      "passed": false,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий"
+        },
+        "revenue": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 61,732,000 руб., тренд: -3%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 13.3 лет (30.01.2013)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Макариков Андрей Владимирович",
+          "director_position": "директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268363"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "11182714",
+    "name": "ООО \"Сэти Ароматикс\"",
+    "ogrn": "5177746028499",
+    "registration_date": "01 апреля 2024 г.",
+    "inn": "7716871330",
+    "capital": "400 000 руб.",
+    "address": "Стерлитамакский р-н, с Загородный, ул Стерлибашевский Тракт, зд. 2, помещ. 6",
+    "director": "Бурангулов Игорь Уралович",
+    "status": "Действующая организация",
+    "phones": [
+      "+79663643661"
+    ],
+    "emails": [
+      "sales@seticompany.ru",
+      "dziri@yandex.ru"
+    ],
+    "site": "http://seticompany.ru/",
+    "okved_main": "Производство средств для ароматизации и дезодорирования воздуха и восков",
+    "revenue": "51 млн руб.",
+    "profit": "2,6 млн руб.",
+    "score_data": {
+      "total_score": 35,
+      "passed": false,
+      "blocks": {
+        "okved": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство средств для ароматизации и дезодорирования воздуха и восков"
+        },
+        "headcount": {
+          "score": 0,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "0 вакансий"
+        },
+        "revenue": {
+          "score": 5,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 50,544,000 руб., тренд: -37%"
+        },
+        "age": {
+          "score": 15,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 8.6 лет (03.10.2017)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Бурангулов Игорь Уралович",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268367"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  },
+  {
+    "id": "6844960",
+    "name": "ООО \"Парис\"",
+    "ogrn": "1135011000189",
+    "registration_date": "06 мая 2025 г.",
+    "inn": "5011033790",
+    "capital": "11 000 руб.",
+    "address": "город Егорьевск, ул. Парижской Коммуны, д. 1б литера б12",
+    "director": "Панфилов Роман Геннадьевич",
+    "status": "Действующая организация",
+    "phones": [
+      "+79261024872",
+      "+79055857466"
+    ],
+    "emails": [
+      "borispereslavzev@mail.ru",
+      "marketing@domix.pro"
+    ],
+    "site": "http://domix.pro/",
+    "okved_main": "&quot;Производство мыла и моющих, чистящих и полирующих средств; парфюмерных и косметических средств&quot;",
+    "revenue": "21 млн руб.",
+    "profit": "-22 млн руб.",
+    "score_data": {}
+  },
+  {
+    "id": "2090097",
+    "name": "ООО \"Парли\"",
+    "ogrn": "1091690023072",
+    "registration_date": "16 февраля 2023 г.",
+    "inn": "1659092774",
+    "capital": "10 000 руб.",
+    "address": "г Казань, пр-кт Победы, д. 46а, пом 2",
+    "director": "Михайлова Елена Владимировна",
+    "status": "Действующая организация",
+    "phones": [
+      "+74997227960",
+      "+78432935388"
+    ],
+    "emails": [
+      "aidaro@nm.ru",
+      "anisa@parli.ru"
+    ],
+    "site": "http://parli.ru/",
+    "okved_main": "Производство мыла и моющих, чистящих и полирующих средств",
+    "revenue": "0  руб.",
+    "profit": "0  руб.",
+    "score_data": {
+      "total_score": 40,
+      "passed": false,
+      "blocks": {
+        "okved": {
+          "score": 15,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Производство мыла и моющих, чистящих и полирующих средств"
+        },
+        "headcount": {
+          "score": 5,
+          "max": 30,
+          "data_source": "hh.ru_browser_navigate",
+          "details": "14 вакансий"
+        },
+        "revenue": {
+          "score": 0,
+          "max": 20,
+          "data_source": "rusprofile_raw",
+          "details": "Выручка: 0 руб., тренд: +0%"
+        },
+        "age": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "Возраст: 17.0 лет (12.05.2009)"
+        },
+        "region": {
+          "score": 10,
+          "max": 15,
+          "data_source": "rusprofile_raw",
+          "details": "ПФО"
+        },
+        "lpr": {
+          "director_name": "Михайлова Елена Владимировна",
+          "director_position": "генеральный директор",
+          "data_source": "rusprofile_raw",
+          "parsed_at": "2026-05-15T16:11:40.268370"
+        },
+        "website": {
+          "found": false,
+          "pending_browser": true,
+          "reason": "curl_blocked_from_wsl"
+        }
+      }
+    }
+  }
+]
