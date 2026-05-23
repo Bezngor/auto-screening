@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-05-16T08:06:17.357902",
+  "batch_size": 5,
+  "companies": [
+    {
+      "num": 1,
+      "name": "ООО \"Алтэя\"",
+      "inn": "2204055900",
+      "url": "https://hh.ru/search/vacancy?text=Алтэя",
+      "current_score": 82,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 2,
+      "name": "ООО \"Терра Пласт\"",
+      "inn": "7802555585",
+      "url": "https://hh.ru/search/vacancy?text=Терра+Пласт",
+      "current_score": 82,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 3,
+      "name": "ООО \"Капелла\"",
+      "inn": "5249072235",
+      "url": "https://hh.ru/search/vacancy?text=Капелла",
+      "current_score": 80,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 4,
+      "name": "ООО \"Орбита СП\"",
+      "inn": "4312127120",
+      "url": "https://hh.ru/search/vacancy?text=Орбита+СП",
+      "current_score": 80,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 5,
+      "name": "ООО \"Бодитон\"",
+      "inn": "5404515325",
+      "url": "https://hh.ru/search/vacancy?text=Бодитон",
+      "current_score": 80,
+      "has_headcount": true,
+      "is_new": false
+    }
+  ]
+}

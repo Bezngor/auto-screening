@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-05-16T08:23:23.325770",
+  "batch_size": 5,
+  "companies": [
+    {
+      "num": 1,
+      "name": "ООО \"Алтэя\"",
+      "inn": "2204055900",
+      "url": "https://hh.ru/search/vacancy?text=Алтэя",
+      "current_score": 82,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 2,
+      "name": "ООО \"Капелла\"",
+      "inn": "5249072235",
+      "url": "https://hh.ru/search/vacancy?text=Капелла",
+      "current_score": 80,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 3,
+      "name": "ООО \"ЕАТК\"",
+      "inn": "1215180588",
+      "url": "https://hh.ru/search/vacancy?text=ЕАТК",
+      "current_score": 77,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 4,
+      "name": "ООО \"Шайн Системс\"",
+      "inn": "5407951552",
+      "url": "https://hh.ru/search/vacancy?text=Шайн+Системс",
+      "current_score": 75,
+      "has_headcount": true,
+      "is_new": false
+    },
+    {
+      "num": 5,
+      "name": "ООО \"Аюна\"",
+      "inn": "7813192189",
+      "url": "https://hh.ru/search/vacancy?text=Аюна",
+      "current_score": 75,
+      "has_headcount": true,
+      "is_new": false
+    }
+  ]
+}

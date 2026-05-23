@@ -179,13 +179,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 2,
         "b3_expansion": 3,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 29,
+      "website_additional_score": 27,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -194,8 +194,8 @@
         "note": "1 контрактов, 725 выиграно"
       }
     },
-    "total_score": 108,
-    "max_possible": 100,
+    "total_score": 120,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -435,13 +435,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 18,
+      "website_additional_score": 16,
       "gz_scores": {
         "total": 3,
         "e2_stability": 3,
@@ -450,8 +450,8 @@
         "note": "1 контрактов, 9 выиграно"
       }
     },
-    "total_score": 103,
-    "max_possible": 100,
+    "total_score": 104,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -649,13 +649,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 2,
         "b3_expansion": 3,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 23,
+      "website_additional_score": 21,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -664,8 +664,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 100,
-    "max_possible": 100,
+    "total_score": 103,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 0,
@@ -679,7 +679,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "5d087317-4308-4dfc-bb8a-22374d32c3da"
+    "yougile_task_id": "5d087317-4308-4dfc-bb8a-22374d32c3da",
+    "pending_reason": null
   },
   {
     "id": "10261429",
@@ -863,13 +864,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 2,
         "b3_expansion": 3,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 30,
+      "website_additional_score": 28,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -878,8 +879,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 100,
-    "max_possible": 100,
+    "total_score": 110,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -1053,13 +1054,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1068,8 +1069,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 97,
-    "max_possible": 100,
+    "total_score": 95,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 0,
@@ -1083,7 +1084,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "2b6c165a-4e31-4cd1-b8ce-a40c50411928"
+    "yougile_task_id": "2b6c165a-4e31-4cd1-b8ce-a40c50411928",
+    "pending_reason": null
   },
   {
     "id": "7257281",
@@ -1267,13 +1269,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1282,8 +1284,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 97,
-    "max_possible": 100,
+    "total_score": 95,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -1374,13 +1376,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 25,
+      "website_additional_score": 23,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1389,10 +1391,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 95,
-    "max_possible": 70,
+    "total_score": 93,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -1483,13 +1485,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1498,10 +1500,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 94,
-    "max_possible": 70,
+    "total_score": 92,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -1694,13 +1696,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1709,8 +1711,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 94,
-    "max_possible": 100,
+    "total_score": 97,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -1907,13 +1909,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -1922,8 +1924,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 92,
-    "max_possible": 100,
+    "total_score": 90,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -2122,13 +2124,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2137,8 +2139,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 92,
-    "max_possible": 100,
+    "total_score": 90,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -2233,13 +2235,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2248,10 +2250,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -2342,13 +2344,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -2357,10 +2359,10 @@
         "note": "3 контрактов, 16 выиграно"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 3,
       "total_amount_summary": "руб.",
@@ -2434,13 +2436,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2449,10 +2451,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -2535,13 +2537,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2550,10 +2552,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -2638,13 +2640,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2653,10 +2655,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -2833,13 +2835,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2848,8 +2850,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 100,
+    "total_score": 85,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -2928,13 +2930,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -2943,10 +2945,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -3032,13 +3034,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3047,10 +3049,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -3127,13 +3129,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3142,10 +3144,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 87,
-    "max_possible": 70,
+    "total_score": 85,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -3375,13 +3377,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3390,8 +3392,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 86,
-    "max_possible": 100,
+    "total_score": 104,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -3520,13 +3522,13 @@
         "c1": 2,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 11,
+      "website_additional_score": 9,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -3535,10 +3537,10 @@
         "note": "1 контрактов, 577 выиграно"
       }
     },
-    "total_score": 84,
-    "max_possible": 70,
+    "total_score": 82,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -3660,13 +3662,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 18,
+      "website_additional_score": 16,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3675,10 +3677,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 83,
-    "max_possible": 70,
+    "total_score": 81,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -3822,13 +3824,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3837,8 +3839,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 82,
-    "max_possible": 100,
+    "total_score": 80,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 0,
@@ -3852,7 +3854,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "49c53e4a-05d0-4909-aa0c-e9fc0583f5e2"
+    "yougile_task_id": "49c53e4a-05d0-4909-aa0c-e9fc0583f5e2",
+    "pending_reason": null
   },
   {
     "id": "5434667",
@@ -3916,13 +3919,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -3931,10 +3934,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 82,
-    "max_possible": 70,
+    "total_score": 80,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -4007,13 +4010,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -4022,10 +4025,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 82,
-    "max_possible": 70,
+    "total_score": 80,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -4159,13 +4162,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -4174,8 +4177,8 @@
         "note": "2 контрактов, 100 выиграно"
       }
     },
-    "total_score": 82,
-    "max_possible": 100,
+    "total_score": 80,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 2,
@@ -4215,7 +4218,8 @@
       ],
       "contracts": []
     },
-    "yougile_task_id": "165510a1-0043-4124-ae46-d05d665ce07b"
+    "yougile_task_id": "165510a1-0043-4124-ae46-d05d665ce07b",
+    "pending_reason": null
   },
   {
     "id": "10577244",
@@ -4303,10 +4307,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 82,
-    "max_possible": 70,
+    "total_score": 60,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "website_analysis": {
       "url": "https://krygina.com",
       "company_type": "производство (собственный бренд)",
@@ -4438,13 +4442,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 3,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 2,
         "b3_expansion": 3,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 31,
+      "website_additional_score": 29,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -4453,10 +4457,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 81,
-    "max_possible": 70,
+    "total_score": 79,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -4541,13 +4545,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -4556,10 +4560,10 @@
         "note": "23 контрактов, 11 выиграно"
       }
     },
-    "total_score": 80,
-    "max_possible": 70,
+    "total_score": 78,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 23,
       "total_amount_summary": "руб.",
@@ -4662,13 +4666,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -4677,10 +4681,10 @@
         "note": "3 контрактов, 838 выиграно"
       }
     },
-    "total_score": 80,
-    "max_possible": 70,
+    "total_score": 78,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 3,
       "total_amount_summary": "руб.",
@@ -4803,13 +4807,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -4818,10 +4822,10 @@
         "note": "1 контрактов, 215 выиграно"
       }
     },
-    "total_score": 80,
-    "max_possible": 70,
+    "total_score": 78,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -4939,13 +4943,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -4954,10 +4958,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 79,
-    "max_possible": 70,
+    "total_score": 77,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -5054,13 +5058,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 3,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 19,
+      "website_additional_score": 17,
       "gz_scores": {
         "total": 10,
         "e2_stability": 3,
@@ -5069,10 +5073,10 @@
         "note": "424 контрактов, 36 выиграно"
       }
     },
-    "total_score": 79,
-    "max_possible": 70,
+    "total_score": 77,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 424,
       "total_amount_summary": "руб.",
@@ -5228,7 +5232,7 @@
       }
     },
     "total_score": 78,
-    "max_possible": 100,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 3,
@@ -5284,7 +5288,8 @@
       ],
       "contracts": []
     },
-    "yougile_task_id": "1750b0cb-119a-4263-8633-81409cec9e03"
+    "yougile_task_id": "1750b0cb-119a-4263-8633-81409cec9e03",
+    "pending_reason": null
   },
   {
     "id": "9256118",
@@ -5444,7 +5449,7 @@
       }
     },
     "total_score": 75,
-    "max_possible": 100,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -5542,13 +5547,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 3,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 2,
         "b3_expansion": 3,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -5557,10 +5562,10 @@
         "note": "1 контрактов, 0 выиграно"
       }
     },
-    "total_score": 74,
-    "max_possible": 70,
+    "total_score": 72,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -5682,13 +5687,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -5697,10 +5702,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 74,
-    "max_possible": 70,
+    "total_score": 72,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -5797,13 +5802,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 4
       },
       "website_score_integrated": true,
-      "website_additional_score": 20,
+      "website_additional_score": 18,
       "gz_scores": {
         "total": 3,
         "e2_stability": 3,
@@ -5812,10 +5817,10 @@
         "note": "1 контрактов, 7 выиграно"
       }
     },
-    "total_score": 73,
-    "max_possible": 70,
+    "total_score": 71,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -5901,13 +5906,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -5916,10 +5921,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 72,
-    "max_possible": 70,
+    "total_score": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -5992,13 +5997,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -6007,10 +6012,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 72,
-    "max_possible": 70,
+    "total_score": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -6084,13 +6089,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -6099,10 +6104,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 72,
-    "max_possible": 70,
+    "total_score": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -6176,13 +6181,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -6191,10 +6196,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 72,
-    "max_possible": 70,
+    "total_score": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -6268,13 +6273,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -6283,10 +6288,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 72,
-    "max_possible": 70,
+    "total_score": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -6383,13 +6388,13 @@
         "c1": 2,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 11,
+      "website_additional_score": 9,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -6398,10 +6403,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 71,
-    "max_possible": 70,
+    "total_score": 69,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -6475,13 +6480,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 3,
         "e2_stability": 3,
@@ -6490,10 +6495,10 @@
         "note": "4 контрактов, 1 выиграно"
       }
     },
-    "total_score": 70,
-    "max_possible": 70,
+    "total_score": 68,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 4,
       "total_amount_summary": "руб.",
@@ -6603,13 +6608,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 8,
         "e2_stability": 3,
@@ -6618,10 +6623,10 @@
         "note": "3 контрактов, 20 выиграно"
       }
     },
-    "total_score": 70,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 68,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 3,
       "total_amount_summary": "руб.",
@@ -6793,8 +6798,8 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 70,
-    "max_possible": 100,
+    "total_score": 75,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -6971,7 +6976,7 @@
       }
     },
     "total_score": 70,
-    "max_possible": 100,
+    "max_possible": 137,
     "passed": true,
     "pending_reason": null,
     "government_contracts": {
@@ -7145,10 +7150,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 70,
-    "max_possible": 100,
-    "passed": true,
-    "pending_reason": null,
+    "total_score": 60,
+    "max_possible": 137,
+    "passed": false,
+    "pending_reason": "Скор 60/137 ниже порога 68",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -7288,7 +7293,7 @@
       }
     },
     "total_score": 70,
-    "max_possible": 100,
+    "max_possible": 137,
     "passed": true,
     "government_contracts": {
       "total_contracts": 0,
@@ -7302,7 +7307,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "668f4daa-34f1-4158-94e0-de93f8202fcf"
+    "yougile_task_id": "668f4daa-34f1-4158-94e0-de93f8202fcf",
+    "pending_reason": null
   },
   {
     "id": "3338843",
@@ -7386,13 +7392,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 8
       },
       "website_score_integrated": true,
-      "website_additional_score": 24,
+      "website_additional_score": 22,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -7401,10 +7407,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 69,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 67,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -7498,9 +7504,9 @@
       }
     },
     "total_score": 68,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -7596,13 +7602,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 18,
+      "website_additional_score": 16,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -7611,10 +7617,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 68,
-    "max_possible": 70,
+    "total_score": 66,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -7755,13 +7761,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 18,
+      "website_additional_score": 16,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -7770,10 +7776,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 68,
-    "max_possible": 70,
+    "total_score": 66,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -7851,13 +7857,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -7866,10 +7872,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -7943,13 +7949,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -7958,10 +7964,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -8077,13 +8083,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8092,10 +8098,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -8178,13 +8184,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8193,10 +8199,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8269,13 +8275,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8284,10 +8290,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8361,13 +8367,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8376,10 +8382,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8447,13 +8453,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8462,10 +8468,10 @@
         "note": "2 контрактов, 0 выиграно"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 2,
       "total_amount_summary": "руб.",
@@ -8539,13 +8545,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8554,10 +8560,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8631,13 +8637,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8646,10 +8652,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -8757,13 +8763,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8772,10 +8778,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8849,13 +8855,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8864,10 +8870,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -8941,13 +8947,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -8956,10 +8962,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -9050,13 +9056,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -9065,10 +9071,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -9164,13 +9170,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -9179,10 +9185,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -9284,13 +9290,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -9299,10 +9305,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -9415,9 +9421,9 @@
       }
     },
     "total_score": 67,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -9514,13 +9520,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -9529,10 +9535,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 67,
-    "max_possible": 70,
+    "total_score": 65,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -9627,13 +9633,13 @@
         "c1": 2,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 11,
+      "website_additional_score": 9,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -9642,10 +9648,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 66,
-    "max_possible": 70,
+    "total_score": 64,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -9819,10 +9825,10 @@
         "note": "4 контрактов, 0 выиграно"
       }
     },
-    "total_score": 65,
-    "max_possible": 100,
-    "passed": true,
-    "pending_reason": null,
+    "total_score": 50,
+    "max_possible": 137,
+    "passed": false,
+    "pending_reason": "Скор 50/137 ниже порога 68",
     "government_contracts": {
       "total_contracts": 4,
       "total_amount_summary": "руб.",
@@ -9945,9 +9951,9 @@
       }
     },
     "total_score": 65,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -10134,8 +10140,8 @@
       }
     },
     "total_score": 65,
-    "max_possible": 100,
-    "passed": true,
+    "max_possible": 137,
+    "passed": false,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -10148,7 +10154,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "438273a8-bc95-47dc-bf2f-b84759264b6f"
+    "yougile_task_id": "438273a8-bc95-47dc-bf2f-b84759264b6f",
+    "pending_reason": "Скор 65/137 ниже порога 68"
   },
   {
     "id": "11521675",
@@ -10232,13 +10239,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "site": "http://omegafarm.ru/",
       "gz_scores": {
         "total": 0,
@@ -10248,10 +10255,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 64,
-    "max_possible": 70,
+    "total_score": 62,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -10345,13 +10352,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 3,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 19,
+      "website_additional_score": 17,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -10360,10 +10367,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 64,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 62,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -10460,13 +10467,13 @@
         "c1": 2,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 11,
+      "website_additional_score": 9,
       "gz_scores": {
         "total": 3,
         "e2_stability": 3,
@@ -10475,10 +10482,10 @@
         "note": "1 контрактов, 9 выиграно"
       }
     },
-    "total_score": 64,
-    "max_possible": 70,
+    "total_score": 62,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1,
       "total_amount_summary": "руб.",
@@ -10595,13 +10602,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -10610,10 +10617,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 64,
-    "max_possible": 70,
+    "total_score": 62,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -10707,9 +10714,9 @@
       }
     },
     "total_score": 63,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -10803,9 +10810,9 @@
       }
     },
     "total_score": 63,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -10941,13 +10948,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 2,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 18,
+      "website_additional_score": 16,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -10956,10 +10963,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 63,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 61,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11054,13 +11061,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11069,10 +11076,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11168,13 +11175,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11183,10 +11190,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11282,13 +11289,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11297,10 +11304,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11396,13 +11403,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11411,10 +11418,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11511,13 +11518,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11526,10 +11533,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11625,13 +11632,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11640,10 +11647,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11739,13 +11746,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11754,10 +11761,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11854,13 +11861,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11869,10 +11876,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -11969,13 +11976,13 @@
         "c1": 8,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 17,
+      "website_additional_score": 15,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -11984,10 +11991,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 62,
-    "max_possible": 70,
-    "passed": false,
-    "pending_reason": "low_score",
+    "total_score": 60,
+    "max_possible": 107,
+    "passed": true,
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12098,9 +12105,9 @@
       }
     },
     "total_score": 62,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12197,13 +12204,13 @@
         "c1": 2,
         "c2": 5,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 11,
+      "website_additional_score": 9,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -12212,10 +12219,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 61,
-    "max_possible": 70,
+    "total_score": 59,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12348,8 +12355,8 @@
       }
     },
     "total_score": 60,
-    "max_possible": 100,
-    "passed": true,
+    "max_possible": 137,
+    "passed": false,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12362,7 +12369,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "7db82a8e-c083-4880-81d0-58f256220cf0"
+    "yougile_task_id": "7db82a8e-c083-4880-81d0-58f256220cf0",
+    "pending_reason": "Скор 60/137 ниже порога 68"
   },
   {
     "id": "10573971",
@@ -12452,9 +12460,9 @@
       }
     },
     "total_score": 60,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 1281,
       "total_amount_summary": "руб.",
@@ -12598,8 +12606,8 @@
       }
     },
     "total_score": 60,
-    "max_possible": 100,
-    "passed": true,
+    "max_possible": 137,
+    "passed": false,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12612,7 +12620,8 @@
       "main_customers": [],
       "note": "Нет данных (404 — компания не участвует в госзакупках)"
     },
-    "yougile_task_id": "6de1fd0c-d502-48d1-a4a0-7d5500e3a4e0"
+    "yougile_task_id": "6de1fd0c-d502-48d1-a4a0-7d5500e3a4e0",
+    "pending_reason": "Скор 60/137 ниже порога 68"
   },
   {
     "id": "10790747",
@@ -12712,9 +12721,9 @@
       }
     },
     "total_score": 60,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 81,
       "total_amount_summary": "руб.",
@@ -12825,13 +12834,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -12840,10 +12849,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 59,
-    "max_possible": 70,
+    "total_score": 57,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -12940,13 +12949,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -12955,10 +12964,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 59,
-    "max_possible": 70,
+    "total_score": 57,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13054,13 +13063,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -13069,10 +13078,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 59,
-    "max_possible": 70,
+    "total_score": 57,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13184,9 +13193,9 @@
       }
     },
     "total_score": 57,
-    "max_possible": 70,
+    "max_possible": 107,
     "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "pending_reason": null,
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13325,7 +13334,7 @@
       }
     },
     "total_score": 55,
-    "max_possible": 100,
+    "max_possible": 137,
     "passed": false,
     "government_contracts": {
       "total_contracts": 171,
@@ -13353,7 +13362,8 @@
       ],
       "contracts": []
     },
-    "yougile_task_id": "6841ab0e-0f7a-4db0-88c2-06de065f6e20"
+    "yougile_task_id": "6841ab0e-0f7a-4db0-88c2-06de065f6e20",
+    "pending_reason": "Скор 55/137 ниже порога 68"
   },
   {
     "id": "1977825",
@@ -13436,13 +13446,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -13451,10 +13461,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 54,
-    "max_possible": 70,
+    "total_score": 52,
+    "max_possible": 107,
     "passed": false,
-    "pending_reason": "low_score",
+    "pending_reason": "Скор 52/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13549,13 +13559,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -13564,10 +13574,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 54,
-    "max_possible": 70,
+    "total_score": 52,
+    "max_possible": 107,
     "passed": false,
-    "pending_reason": "low_score",
+    "pending_reason": "Скор 52/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13664,13 +13674,13 @@
         "c1": 2,
         "c2": 3,
         "c4": 1,
-        "b4_no_erp": 2,
+        "b4_no_erp": 0,
         "e2_investment": 0,
         "b3_expansion": 0,
         "d1_confirmed": 1
       },
       "website_score_integrated": true,
-      "website_additional_score": 9,
+      "website_additional_score": 7,
       "gz_scores": {
         "total": 0,
         "e2_stability": 0,
@@ -13679,10 +13689,10 @@
         "note": "Нет госзакупок"
       }
     },
-    "total_score": 54,
-    "max_possible": 70,
+    "total_score": 52,
+    "max_possible": 107,
     "passed": false,
-    "pending_reason": "low_score",
+    "pending_reason": "Скор 52/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -13784,9 +13794,9 @@
       }
     },
     "total_score": 53,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 53/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 2,
       "total_amount_summary": "руб.",
@@ -13928,8 +13938,8 @@
       }
     },
     "total_score": 52,
-    "max_possible": 100,
-    "passed": true,
+    "max_possible": 137,
+    "passed": false,
     "government_contracts": {
       "total_contracts": 392,
       "total_amount_summary": "руб.",
@@ -13942,7 +13952,8 @@
       "main_customers": [],
       "contracts": []
     },
-    "yougile_task_id": "c694903b-5642-47d8-bdc4-d3a53c407ea6"
+    "yougile_task_id": "c694903b-5642-47d8-bdc4-d3a53c407ea6",
+    "pending_reason": "Скор 52/137 ниже порога 68"
   },
   {
     "id": "3822955",
@@ -14031,9 +14042,9 @@
       }
     },
     "total_score": 50,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 50/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -14097,9 +14108,9 @@
       }
     },
     "total_score": 50,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 50/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
@@ -14201,9 +14212,9 @@
       }
     },
     "total_score": 50,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 50/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -14314,9 +14325,9 @@
       }
     },
     "total_score": 50,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 50/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "руб.",
@@ -14440,9 +14451,9 @@
       }
     },
     "total_score": 50,
-    "max_possible": 70,
-    "passed": true,
-    "pending_reason": "hh.ru headcount needed",
+    "max_possible": 107,
+    "passed": false,
+    "pending_reason": "Скор 50/107 ниже порога 54",
     "government_contracts": {
       "total_contracts": 0,
       "total_amount_summary": "",
